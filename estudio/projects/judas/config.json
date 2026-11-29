@@ -1,0 +1,23 @@
+{
+ "title": "Judas foi para o ceu ou para o inferno",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "dore",
+ "voiceover": "input/voiceover.mp3",
+ "script": null,
+ "duration": 93.466,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 1.0,
+ "fadeOut": 2.5,
+ "music": {
+  "enabled": true,
+  "gainDb": -13
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -3
+ },
+ "loudness": -14
+}

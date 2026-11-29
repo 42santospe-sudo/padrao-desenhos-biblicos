@@ -1,0 +1,827 @@
+{
+ "title": "Judas foi para o céu ou para o inferno?",
+ "duration": 95.0,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 3.0,
+   "line": "",
+   "scene": "3D: Jerusalém à noite, telhados planos, luar, câmera desliza baixo",
+   "set": "3d",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "impact",
+     "gain": -14,
+     "pitch": 0.6
+    },
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -20,
+     "dur": 2.8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s02",
+   "start": 3.0,
+   "end": 4.6,
+   "line": "Judas traiu Jesus,",
+   "scene": "Close perfil de Judas encapuzado, tocha à direita, push lento",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.6,
+   "end": 6.9,
+   "line": "recebeu dinheiro por isso e, depois,",
+   "scene": "Insert: mão do sacerdote derrama moedas de prata na palma de Judas",
+   "set": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/coins_pour.wav",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s04",
+   "start": 6.9,
+   "end": 9.1,
+   "line": "demonstrou arrependimento.",
+   "scene": "Judas sob um arco de pedra, cabeça baixa, tocha atrás",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/coin_single.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s05",
+   "start": 9.1,
+   "end": 12.3,
+   "line": "Mas uma pergunta que divide opiniões até hoje é:",
+   "scene": "Wide: rua de muralhas com tochas, Judas pequeno caminha, lua",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "footstep",
+     "gain": -16
+    },
+    {
+     "at": 0.85,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 1.5,
+     "name": "footstep",
+     "gain": -16
+    },
+    {
+     "at": 1.6,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.7
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s06",
+   "start": 12.3,
+   "end": 15.1,
+   "line": "Judas foi para o céu ou para o inferno?",
+   "scene": "Céu dourado em cima, brasa infernal embaixo, Judas no meio; CÉU OU INFERNO?",
+   "set": "split",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.12,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s07",
+   "start": 15.1,
+   "end": 17.5,
+   "line": "A Bíblia conta, em Mateus 27,",
+   "scene": "Pátio do templo: colunas imensas, braseiro; MATEUS 27",
+   "set": "temple",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
+  },
+  {
+   "id": "s08",
+   "start": 17.5,
+   "end": 20.0,
+   "line": "que Judas, ao perceber o que havia feito,",
+   "scene": "Judas no templo percebe o que fez: mãos ao rosto",
+   "set": "temple",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 20.0,
+   "end": 22.2,
+   "line": "ficou profundamente angustiado,",
+   "scene": "Close perfil de Judas, cabeça cai, angústia",
+   "set": "temple",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s10",
+   "start": 22.2,
+   "end": 24.0,
+   "line": "devolveu as moedas de prata e",
+   "scene": "Moedas lançadas caem e se espalham no chão de pedra; 30 MOEDAS",
+   "set": "coinsfall",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.25,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 0.55,
+     "name": "input/sfx/coins_scatter.wav",
+     "gain": -4
+    },
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -14,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s11",
+   "start": 24.0,
+   "end": 26.4,
+   "line": "reconheceu que havia traído sangue inocente.",
+   "scene": "Judas diante de dois sacerdotes, braseiro entre eles",
+   "set": "temple",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s12",
+   "start": 26.4,
+   "end": 30.5,
+   "line": "Mas será que esse arrependimento foi suficiente para sua salvação?",
+   "scene": "Judas ajoelhado sozinho, moedas no chão reluzem; ARREPENDIMENTO?",
+   "set": "temple",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.1,
+     "name": "shimmer",
+     "gain": -18
+    },
+    {
+     "at": 2.6,
+     "name": "riser",
+     "gain": -18,
+     "dur": 1.4
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s13",
+   "start": 30.5,
+   "end": 32.7,
+   "line": "Em Mateus 26:24,",
+   "scene": "Cenáculo: mesa longa, lamparinas, janelas em arco; MATEUS 26:24",
+   "set": "upper",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -16,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s14",
+   "start": 32.7,
+   "end": 36.5,
+   "line": "Jesus declarou que o Filho do Homem iria conforme estava escrito,",
+   "scene": "Jesus ao centro da mesa entre os discípulos, luz suave",
+   "set": "upper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s15",
+   "start": 36.5,
+   "end": 40.0,
+   "line": "mas pronunciou palavras severas sobre aquele que o entregaria.",
+   "scene": "Judas na ponta da mesa, metade na sombra; Jesus desfocado ao fundo",
+   "set": "upper",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -18,
+     "pitch": 0.6
+    },
+    {
+     "at": 1.8,
+     "name": "heartbeat",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s16",
+   "start": 40.0,
+   "end": 42.0,
+   "line": "E em João 17:12,",
+   "scene": "Insert: pergaminho se desenrola à luz de lamparina; JOÃO 17:12",
+   "set": "scroll",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -14,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s17",
+   "start": 42.0,
+   "end": 45.4,
+   "line": "Judas é associado à expressão 'filho da perdição'.",
+   "scene": "Close perfil de Judas isolado, contraluz vermelho; FILHO DA PERDIÇÃO",
+   "set": "black",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -14,
+     "dur": 1.4
+    },
+    {
+     "at": 1.68,
+     "name": "impact",
+     "gain": -5
+    },
+    {
+     "at": 1.7,
+     "name": "stinger",
+     "gain": -16,
+     "pitch": 0.8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s18",
+   "start": 45.4,
+   "end": 50.4,
+   "line": "Essas passagens são frequentemente usadas para argumentar que Judas estava condenado.",
+   "scene": "Judas sai pela porta para a noite, contraluz da sala, sombra longa",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "footstep",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "footstep",
+     "gain": -15
+    },
+    {
+     "at": 2.2,
+     "name": "footstep",
+     "gain": -16
+    },
+    {
+     "at": 3.0,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s19",
+   "start": 50.4,
+   "end": 54.0,
+   "line": "Porém, a Bíblia não apresenta uma descrição explícita do destino",
+   "scene": "Paisagem escura e tempestuosa, Judas caminha sozinho na crista",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "thunder",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -17
+   }
+  },
+  {
+   "id": "s20",
+   "start": 54.0,
+   "end": 59.0,
+   "line": "final de Judas após sua morte, como uma narrativa detalhada de seu julgamento eterno.",
+   "scene": "Nuvens densas, luz rasga o céu; O MISTÉRIO",
+   "set": "sky",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16,
+     "pitch": 0.5
+    },
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -19
+   }
+  },
+  {
+   "id": "s21",
+   "start": 59.0,
+   "end": 62.1,
+   "line": "O arrependimento que ele demonstrou é relatado,",
+   "scene": "Judas de pé no morro contra o céu, olhando para cima, vento",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s22",
+   "start": 62.1,
+   "end": 64.4,
+   "line": "mas a Escritura não descreve diretamente o",
+   "scene": "Insert: Escritura aberta à luz de lamparina, linhas se apagam",
+   "set": "scroll",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -16,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s23",
+   "start": 64.4,
+   "end": 67.6,
+   "line": "que aconteceu com ele diante de Deus após a morte.",
+   "scene": "Céu vazio com feixes de luz entre as nuvens; SEU DESTINO?",
+   "set": "sky",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -14,
+     "dur": 1.0
+    },
+    {
+     "at": 1.06,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 1.1,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s24",
+   "start": 67.6,
+   "end": 71.6,
+   "line": "Por isso, afirmar categoricamente que sabemos o destino eterno",
+   "scene": "Wide contemplativo: aurora sobre colinas e cidade antiga distante",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.8
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -20,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s25",
+   "start": 71.6,
+   "end": 75.6,
+   "line": "de Judas vai além do que o texto bíblico revela de maneira explícita.",
+   "scene": "Judas sentado numa rocha de costas, olhando a aurora",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s26",
+   "start": 75.6,
+   "end": 79.8,
+   "line": "Seu episódio também nos faz refletir sobre culpa, arrependimento,",
+   "scene": "Close perfil de Judas, luz fria lateral; CULPA",
+   "set": "black",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.7
+    },
+    {
+     "at": 0.3,
+     "name": "heartbeat",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s27",
+   "start": 79.8,
+   "end": 82.8,
+   "line": "misericórdia e as consequências de nossas escolhas.",
+   "scene": "Mesmo close: luz dourada atravessa o rosto; MISERICÓRDIA",
+   "set": "black",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -12
+    },
+    {
+     "at": 0.15,
+     "name": "impact",
+     "gain": -14,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s28",
+   "start": 82.8,
+   "end": 88.7,
+   "line": "E você, acredita que Judas foi condenado ou que a misericórdia de Deus poderia alcançá-lo?",
+   "scene": "Nuvens douradas, luz descendo, câmera sobe; E VOCÊ?",
+   "set": "sky",
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s29",
+   "start": 88.7,
+   "end": 95.0,
+   "line": "Comente sua opinião e escreva AMÉM se acredita na misericórdia do Senhor!",
+   "scene": "Encerramento: luz dourada sobre a cidade antiga; AMÉM; fade-out",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.9,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.55
+    },
+    {
+     "at": 1.92,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 15.1,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 15.1,
+   "end": 30.5,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 30.5,
+   "end": 50.4,
+   "mood": "dark",
+   "intensity": 0.5
+  },
+  {
+   "start": 50.4,
+   "end": 67.6,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 67.6,
+   "end": 82.8,
+   "mood": "sad",
+   "intensity": 0.3
+  },
+  {
+   "start": 82.8,
+   "end": 95.0,
+   "mood": "hopeful",
+   "intensity": 0.4
+  }
+ ]
+}
