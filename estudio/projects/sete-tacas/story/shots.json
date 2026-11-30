@@ -1,0 +1,1458 @@
+{
+ "title": "As 7 taças do Apocalipse",
+ "duration": 146.678,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 6.25,
+   "line": "7 anjos avançam, segurando 7 taças de ouro cheias do acerto de contas final.",
+   "scene": "3D: templo celeste entre nuvens, sete anjos avançam com taças de ouro",
+   "set": "3d",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -20,
+     "dur": 3.0
+    },
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -14,
+     "pitch": 0.6
+    },
+    {
+     "at": 3.6,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s02",
+   "start": 6.25,
+   "end": 9.14,
+   "line": "Desta vez, não se trata mais de um aviso,",
+   "scene": "Close: taça de ouro nas mãos do anjo, conteúdo rubro fervendo",
+   "set": "insert",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s03",
+   "start": 9.14,
+   "end": 11.45,
+   "line": "mas da punição para a humanidade.",
+   "scene": "Terra sob nuvens pesadas, multidão pequena, luz ameaçadora: PUNIÇÃO",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.12,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s04",
+   "start": 11.45,
+   "end": 14.19,
+   "line": "A primeira taça é derramada sobre a Terra.",
+   "scene": "Anjo no céu inclina a 1ª taça; jorro desce sobre a terra",
+   "set": "pour",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "riser",
+     "gain": -16,
+     "dur": 1.4
+    },
+    {
+     "at": 2.0,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s05",
+   "start": 14.19,
+   "end": 16.58,
+   "line": "Aqueles que carregam a marca da besta",
+   "scene": "Close perfil encapuzado com a marca da besta brilhando na testa",
+   "set": "street",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s06",
+   "start": 16.58,
+   "end": 19.71,
+   "line": "são atingidos por feridas terríveis e dolorosas.",
+   "scene": "Multidão curvada de dor, chagas em brasa: FERIDAS",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s07",
+   "start": 19.71,
+   "end": 21.16,
+   "line": "O juízo começa,",
+   "scene": "Céu de tempestade, relâmpago: JUÍZO",
+   "set": "sky",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "thunder",
+     "gain": -8
+    },
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s08",
+   "start": 21.16,
+   "end": 25.35,
+   "line": "e a humanidade sente o peso das consequências de sua rebeldia.",
+   "scene": "Figuras ajoelhadas sob o peso das nuvens, câmera desce",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -20,
+     "dur": 3.0
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s09",
+   "start": 25.35,
+   "end": 28.03,
+   "line": "A segunda taça é derramada sobre o mar,",
+   "scene": "Anjo derrama a 2ª taça sobre o mar",
+   "set": "pour",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s10",
+   "start": 28.03,
+   "end": 30.65,
+   "line": "e suas águas se transformam em sangue.",
+   "scene": "Ondas do mar mudam de azul para sangue a partir do jorro: SANGUE",
+   "set": "sea",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -16,
+     "dur": 1.8
+    },
+    {
+     "at": 1.3,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s11",
+   "start": 30.65,
+   "end": 32.68,
+   "line": "Toda criatura marinha morre,",
+   "scene": "Sob a água vermelha, peixes afundam sem vida",
+   "set": "under",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -18,
+     "pitch": 0.5
+    },
+    {
+     "at": 0.4,
+     "name": "heartbeat",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s12",
+   "start": 32.68,
+   "end": 37.2,
+   "line": "e aquilo que antes era fonte de vida se torna cenário de destruição.",
+   "scene": "Praia com barcos quebrados, mar vermelho imóvel: DESTRUIÇÃO",
+   "set": "sea",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s13",
+   "start": 37.2,
+   "end": 40.78,
+   "line": "A terceira taça atinge os rios e as fontes de água.",
+   "scene": "Anjo derrama a 3ª taça sobre rios e fontes",
+   "set": "pour",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s14",
+   "start": 40.78,
+   "end": 43.64,
+   "line": "Até a água potável se transforma em sangue.",
+   "scene": "Fonte de pedra e cântaro: a água que corre fica vermelha",
+   "set": "spring",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "riser",
+     "gain": -18,
+     "dur": 1.6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s15",
+   "start": 43.64,
+   "end": 47.81,
+   "line": "Então, uma voz declara que os juízos de Deus são justos,",
+   "scene": "Raios de luz do céu, anjo das águas de mão erguida: JUSTOS",
+   "set": "heaven",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s16",
+   "start": 47.81,
+   "end": 51.39,
+   "line": "pois aqueles que derramaram o sangue dos santos e dos profetas",
+   "scene": "Santos e profetas ajoelhados em névoa dourada, como memória",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "heartbeat",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s17",
+   "start": 51.39,
+   "end": 53.92,
+   "line": "agora recebem sangue para beber.",
+   "scene": "Close: cálice enche de líquido vermelho",
+   "set": "insert",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -12,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s18",
+   "start": 53.92,
+   "end": 56.66,
+   "line": "A quarta taça é derramada sobre o sol,",
+   "scene": "Anjo derrama a 4ª taça sobre o sol",
+   "set": "pour",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s19",
+   "start": 56.66,
+   "end": 60.59,
+   "line": "e seu calor se torna tão intenso que os homens são queimados.",
+   "scene": "Sol imenso, ar tremendo de calor, homens cobrindo o rosto: QUEIMADOS",
+   "set": "desert",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -14,
+     "dur": 3.0
+    },
+    {
+     "at": 3.1,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s20",
+   "start": 60.59,
+   "end": 63.97,
+   "line": "Mesmo diante do sofrimento, eles não se arrependem.",
+   "scene": "Homem de pé, imóvel e firme sob o sol ardente",
+   "set": "desert",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "heartbeat",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s21",
+   "start": 63.97,
+   "end": 66.88,
+   "line": "Pelo contrário, blasfemam contra Deus.",
+   "scene": "Homens erguem o punho contra o céu: BLASFEMAM",
+   "set": "desert",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "thunder",
+     "gain": -14
+    },
+    {
+     "at": 1.0,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s22",
+   "start": 66.88,
+   "end": 70.19,
+   "line": "A quinta taça é derramada sobre o trono da besta.",
+   "scene": "Anjo derrama a 5ª taça sobre o trono da besta",
+   "set": "pour",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s23",
+   "start": 70.19,
+   "end": 73.5,
+   "line": "Seu reino mergulha em trevas, e seus seguidores,",
+   "scene": "Cidade do reino: as luzes se apagam em onda: TREVAS",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "slowmo",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s24",
+   "start": 73.5,
+   "end": 77.85,
+   "line": "tomados pela dor, continuam a blasfemar contra o Deus dos céus,",
+   "scene": "Seguidores no escuro, curvados de dor, depois erguem o punho",
+   "set": "dark",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "heartbeat",
+     "gain": -14
+    },
+    {
+     "at": 2.5,
+     "name": "thunder",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s25",
+   "start": 77.85,
+   "end": 80.37,
+   "line": "recusando-se a abandonar suas obras.",
+   "scene": "Figura dá as costas à luz e caminha para a escuridão",
+   "set": "dark",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 0.9,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 1.5,
+     "name": "footstep",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s26",
+   "start": 80.37,
+   "end": 83.66,
+   "line": "A sexta taça seca o grande rio Eufrates,",
+   "scene": "Anjo derrama a 6ª taça sobre o rio Eufrates",
+   "set": "pour",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s27",
+   "start": 83.66,
+   "end": 86.2,
+   "line": "preparando o caminho para os reis do Oriente.",
+   "scene": "Leito do rio seco; reis coroados atravessam vindos do nascente",
+   "set": "riverbed",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "footstep",
+     "gain": -20
+    },
+    {
+     "at": 1.1,
+     "name": "footstep",
+     "gain": -20
+    },
+    {
+     "at": 1.8,
+     "name": "footstep",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s28",
+   "start": 86.2,
+   "end": 89.88,
+   "line": "Então, espíritos malignos saem da boca do dragão,",
+   "scene": "Silhueta do dragão; fumaças escuras saem da sua boca",
+   "set": "abyss",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 2.5
+    },
+    {
+     "at": 1.4,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s29",
+   "start": 89.88,
+   "end": 92.18,
+   "line": "da besta e do falso profeta,",
+   "scene": "A besta com chifres e o falso profeta, fumaça saindo das bocas",
+   "set": "abyss",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -16,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s30",
+   "start": 92.18,
+   "end": 94.31,
+   "line": "enganando os governantes da Terra",
+   "scene": "Reis coroados; espíritos de fumaça giram ao redor das cabeças",
+   "set": "abyss",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -16,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s31",
+   "start": 94.31,
+   "end": 97.52,
+   "line": "e reunindo-os para a batalha do grande dia de Deus,",
+   "scene": "Exércitos se reúnem na planície, lanças e tochas ao anoitecer",
+   "set": "plain",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -16,
+     "dur": 2.8
+    },
+    {
+     "at": 0.5,
+     "name": "footstep",
+     "gain": -18
+    },
+    {
+     "at": 1.2,
+     "name": "footstep",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s32",
+   "start": 97.52,
+   "end": 99.8,
+   "line": "no lugar chamado Armagedom.",
+   "scene": "Vale de Armagedom com o monte ao fundo, fogueiras: ARMAGEDOM",
+   "set": "plain",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s33",
+   "start": 99.8,
+   "end": 104.22,
+   "line": "Mas, em meio a esses acontecimentos, uma advertência ecoa:",
+   "scene": "Noite silenciosa; o eco da advertência numa paisagem quieta",
+   "set": "nightvillage",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s34",
+   "start": 104.22,
+   "end": 106.27,
+   "line": "“Eis que venho como ladrão!",
+   "scene": "Casa à noite, porta e luar, sombra passando: COMO LADRÃO",
+   "set": "nightvillage",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -12,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s35",
+   "start": 106.27,
+   "end": 109.11,
+   "line": "Feliz aquele que permanece vigilante.”",
+   "scene": "Figura acordada vigia com uma lamparina acesa: VIGILANTE",
+   "set": "nightvillage",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s36",
+   "start": 109.11,
+   "end": 111.34,
+   "line": "Então chega a sétima taça.",
+   "scene": "O sétimo anjo; a última taça brilha intensamente",
+   "set": "pour",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12,
+     "dur": 2.2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s37",
+   "start": 111.34,
+   "end": 112.83,
+   "line": "Ela é derramada no ar,",
+   "scene": "A taça é derramada no ar; o céu ondula e se contorce",
+   "set": "pour",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s38",
+   "start": 112.83,
+   "end": 116.15,
+   "line": "e uma voz poderosa, vinda do trono, declara:",
+   "scene": "Trono de luz no céu, raios intensos (sem figura humana)",
+   "set": "heaven",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s39",
+   "start": 116.15,
+   "end": 117.55,
+   "line": "“Está feito!”",
+   "scene": "Clarão branco, onda de choque: ESTÁ FEITO!",
+   "set": "heaven",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -3
+    },
+    {
+     "at": 0.02,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s40",
+   "start": 117.55,
+   "end": 119.32,
+   "line": "Relâmpagos, trovões e um",
+   "scene": "Tempestade de relâmpagos sobre a terra",
+   "set": "sky",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "thunder",
+     "gain": -4
+    },
+    {
+     "at": 0.9,
+     "name": "thunder",
+     "gain": -8,
+     "seed": 3
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s41",
+   "start": 119.32,
+   "end": 122.52,
+   "line": "terremoto sem precedentes abalam a Terra.",
+   "scene": "O chão racha e treme",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -4,
+     "pitch": 0.5
+    },
+    {
+     "at": 0.2,
+     "name": "thunder",
+     "gain": -6,
+     "pitch": 0.5
+    },
+    {
+     "at": 1.5,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.45
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  },
+  {
+   "id": "s42",
+   "start": 122.52,
+   "end": 124.51,
+   "line": "A grande cidade se divide,",
+   "scene": "A grande cidade se parte em pedaços",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -6,
+     "pitch": 0.5
+    },
+    {
+     "at": 0.8,
+     "name": "thunder",
+     "gain": -10,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s43",
+   "start": 124.51,
+   "end": 126.18,
+   "line": "cidades desmoronam,",
+   "scene": "Prédios de pedra desabam em poeira",
+   "set": "city",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.6
+    },
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s44",
+   "start": 126.18,
+   "end": 127.68,
+   "line": "ilhas desaparecem,",
+   "scene": "Ilhas afundam no mar escuro",
+   "set": "sea",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -12,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s45",
+   "start": 127.68,
+   "end": 129.34,
+   "line": "montanhas são abaladas",
+   "scene": "Montanhas tremem, rochas rolam",
+   "set": "mountains",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6,
+     "pitch": 0.45
+    },
+    {
+     "at": 0.5,
+     "name": "thunder",
+     "gain": -10,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -18
+   }
+  },
+  {
+   "id": "s46",
+   "start": 129.34,
+   "end": 132.38,
+   "line": "e enormes pedras de granizo caem do céu.",
+   "scene": "Pedras de granizo gigantes caem do céu e explodem no chão",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 1.1,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 1.7,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 2.3,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.8
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s47",
+   "start": 132.38,
+   "end": 137.56,
+   "line": "O mundo que parecia estar sob o controle dos homens finalmente chega ao seu limite.",
+   "scene": "Terra em ruínas, coroa caída na poeira: LIMITE",
+   "set": "ruins",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "slowmo",
+     "gain": -14
+    },
+    {
+     "at": 4.0,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "s48",
+   "start": 137.56,
+   "end": 141.73,
+   "line": "E diante do cumprimento dessas profecias, uma pergunta permanece:",
+   "scene": "As sete taças vazias em fila, luz fraca",
+   "set": "insert",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s49",
+   "start": 141.73,
+   "end": 146.68,
+   "line": "se esse dia chegasse hoje, você estaria preparado para encontrar o seu Criador?",
+   "scene": "Figura no monte diante de uma grande luz: ESTARIA PREPARADO?",
+   "set": "land",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 3.0
+    },
+    {
+     "at": 2.4,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 11.45,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 11.45,
+   "end": 37.2,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 37.2,
+   "end": 66.88,
+   "mood": "dark",
+   "intensity": 0.5
+  },
+  {
+   "start": 66.88,
+   "end": 80.37,
+   "mood": "dark",
+   "intensity": 0.55
+  },
+  {
+   "start": 80.37,
+   "end": 99.8,
+   "mood": "epic",
+   "intensity": 0.5
+  },
+  {
+   "start": 99.8,
+   "end": 109.11,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 109.11,
+   "end": 132.38,
+   "mood": "epic",
+   "intensity": 0.7
+  },
+  {
+   "start": 132.38,
+   "end": 141.73,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 141.73,
+   "end": 146.678,
+   "mood": "hopeful",
+   "intensity": 0.35
+  }
+ ]
+}

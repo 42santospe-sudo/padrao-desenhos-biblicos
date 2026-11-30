@@ -21,6 +21,23 @@ Este repositório guarda o estúdio de vídeos animados bíblicos do usuário. F
 - `audio/mix.py`: opção `--no-voice` (trilha sem narração, só se o usuário pedir).
 - `tools-extra/coins.py`: sintetiza sons de moedas de prata. `tools-extra/make_shots.py`: exemplo de geração do shots.json.
 
+## Se a rede de pacotes estiver bloqueada (npm/pip/huggingface recusados)
+O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` assim:
+- Three.js r169: `git clone --depth 1 --filter=blob:none --sparse https://github.com/mrdoob/three.js /tmp/three_src`,
+  `git sparse-checkout set --no-cone /build/ /examples/jsm/postprocessing/ /examples/jsm/shaders/`,
+  `git fetch --depth 1 --filter=blob:none origin tag r169 && git checkout r169`; copie `build/` e `examples/jsm/` para
+  `node_modules/three/` (com um package.json `{"name":"three","type":"module","main":"build/three.module.js"}`).
+- Fontes: clone esparso de `google/fonts` (`/ofl/playfairdisplay/`, `/ofl/nunito/`) e copie os `.ttf` variáveis para os
+  nomes `.woff2` que o `player.js` pede em `node_modules/@fontsource/...` (o Chrome aceita TTF com esse nome).
+- Playwright: `ln -s /opt/node-tools/node_modules/playwright node_modules/playwright` (e `playwright-core`).
+- Sem Whisper: `python3 tools-extra/align_pausas.py estudio/projects/<slug>` alinha o roteiro pelas pausas do áudio
+  (usado no vídeo `sete-tacas`, ficou preciso por frase).
+
+## Vídeos feitos
+- `projects/judas` — Judas foi para o céu ou para o inferno (referência aprovada).
+- `projects/sete-tacas` — As 7 taças do Apocalipse (49 cenas, anjo derramando a taça como motivo recorrente,
+  pares espelhados; peças reutilizáveis em `scenes/kit.js`: anjo com asas, taça, jorro, mar, dragão, besta, exército, cidade).
+
 ## Novo vídeo
 Crie `estudio/projects/<slug>` com `tools/new_project.py`, reaproveite `projects/judas/scenes/cast.js` e
 `scenes/sets/sets.js` (personagens com manto, perfil de Judas, palavras de impacto, cenários) e escreva novas cenas.
