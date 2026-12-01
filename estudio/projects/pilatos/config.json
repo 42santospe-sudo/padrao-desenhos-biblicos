@@ -1,0 +1,23 @@
+{
+ "title": "Pilatos o homem que condenou um inocente",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "dore",
+ "voiceover": "input/voiceover_pad.mp3",
+ "script": "input/script.txt",
+ "duration": 93.884,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0.8,
+ "fadeOut": 2.0,
+ "music": {
+  "enabled": true,
+  "gainDb": -15
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -4
+ },
+ "loudness": -14
+}

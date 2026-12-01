@@ -1,0 +1,774 @@
+{
+ "title": "Pilatos: o homem que condenou um inocente",
+ "duration": 93.884,
+ "shots": [
+  {
+   "id": "p01",
+   "start": 0.0,
+   "end": 3.19,
+   "line": "O homem mais frio de Roma finalmente percebeu que",
+   "scene": "Gancho: perfil de Pilatos na penumbra fria, aproximação lenta",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -22,
+     "dur": 4.0
+    },
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -16,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "p02",
+   "start": 3.19,
+   "end": 6.53,
+   "line": "não estava julgando um prisioneiro comum…",
+   "scene": "Do alto da sede, Pilatos olha Jesus de pé, sozinho na luz",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "p03",
+   "start": 6.53,
+   "end": 9.89,
+   "line": "mas talvez já fosse tarde demais para voltar atrás.",
+   "scene": "Close: mão de Pilatos aperta o braço da cadeira; sombra avança: TARDE DEMAIS",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -18
+    },
+    {
+     "at": 1.0,
+     "name": "stinger",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "p04",
+   "start": 9.89,
+   "end": 13.66,
+   "line": "Pilatos estava acostumado a lidar com criminosos,",
+   "scene": "Pretório: Pilatos sentado no alto, prisioneiros acorrentados abaixo",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/chains.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.4,
+     "name": "sfx/steps_soldiers.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p05",
+   "start": 13.66,
+   "end": 16.36,
+   "line": "rebeldes e homens que imploravam por suas vidas.",
+   "scene": "Homens ajoelhados implorando diante da sede",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "sfx/cloth.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p06",
+   "start": 16.36,
+   "end": 18.42,
+   "line": "Mas Jesus era diferente.",
+   "scene": "Jesus de pé, sereno, na luz: DIFERENTE",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "p07",
+   "start": 18.42,
+   "end": 21.7,
+   "line": "Diante das acusações, permanecia em silêncio.",
+   "scene": "Sacerdotes apontam e acusam; Jesus em silêncio: SILÊNCIO",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "murmur",
+     "gain": -22,
+     "dur": 1.6
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "p08",
+   "start": 21.7,
+   "end": 25.58,
+   "line": "Não implorava, não gritava e não tentava escapar.",
+   "scene": "Perfil de Jesus, calmo, olhar baixo, luz quente",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "p09",
+   "start": 25.58,
+   "end": 30.34,
+   "line": "Pilatos interrogou Jesus e não encontrou nele motivo para condenação.",
+   "scene": "Salão de colunas: Pilatos e Jesus frente a frente",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/steps_stone.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p10",
+   "start": 30.34,
+   "end": 33.11,
+   "line": "Então, tentando escapar daquela decisão,",
+   "scene": "Pilatos dá as costas e se afasta",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/cloth.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.6,
+     "name": "sfx/steps_stone.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "p11",
+   "start": 33.11,
+   "end": 37.01,
+   "line": "enviou Jesus a Herodes, que há muito desejava conhecê-lo.",
+   "scene": "Soldados conduzem Jesus pela rua à noite, com tochas",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/steps_soldiers.wav",
+     "gain": -10
+    },
+    {
+     "at": 1.8,
+     "name": "sfx/door.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "p12",
+   "start": 37.01,
+   "end": 40.66,
+   "line": "Mas Herodes não encontrou respostas para suas expectativas.",
+   "scene": "Herodes no trono com coroa, salão de tochas; Jesus calado diante dele",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -22,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_herod.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "p13",
+   "start": 40.66,
+   "end": 44.28,
+   "line": "Depois de zombar de Jesus, devolveu-o a Pilatos.",
+   "scene": "Zombaria: manto brilhante posto em Jesus; risos em silhueta; devolvido",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/cloth.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "sfx/steps_soldiers.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_herod.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "p14",
+   "start": 44.28,
+   "end": 48.07,
+   "line": "Agora, o governador estava novamente diante de uma escolha.",
+   "scene": "Pilatos sozinho na varanda ao amanhecer: ESCOLHA",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "heartbeat",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "p15",
+   "start": 48.07,
+   "end": 50.82,
+   "line": "Sua própria esposa havia enviado um aviso:",
+   "scene": "Mensageiro entrega o recado a Pilatos",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/steps_stone.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "sfx/cloth.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "p16",
+   "start": 50.82,
+   "end": 53.41,
+   "line": "não se envolvesse com aquele homem justo,",
+   "scene": "A esposa no quarto, à luz de uma lamparina: JUSTO",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "sfx/amb_night.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "p17",
+   "start": 53.41,
+   "end": 56.46,
+   "line": "pois havia sofrido muito em sonhos por causa dele.",
+   "scene": "Sonho inquieto: a esposa dorme agitada, uma luz distante entre sombras",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -24,
+     "dur": 2.4
+    },
+    {
+     "at": 0.5,
+     "name": "heartbeat",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_night.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "p18",
+   "start": 56.46,
+   "end": 58.98,
+   "line": "Pilatos sabia que Jesus era inocente.",
+   "scene": "Close do perfil de Pilatos: INOCENTE",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "impact",
+     "gain": -18,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "p19",
+   "start": 58.98,
+   "end": 62.32,
+   "line": "Mesmo assim, a multidão exigia sua condenação.",
+   "scene": "A multidão abaixo da varanda exige; punhos e tochas: CONDENAÇÃO",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "murmur",
+     "gain": -14,
+     "dur": 2.6
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p20",
+   "start": 62.32,
+   "end": 65.29,
+   "line": "Ele ofereceu libertar um prisioneiro:",
+   "scene": "Na varanda, Pilatos aponta para os dois prisioneiros",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "sfx/chains.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -18
+   }
+  },
+  {
+   "id": "p21",
+   "start": 65.29,
+   "end": 66.26,
+   "line": "Jesus ou Barrabás,",
+   "scene": "Quadro dividido: Jesus na luz em cima, Barrabás na sombra embaixo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -18
+   }
+  },
+  {
+   "id": "p22",
+   "start": 66.26,
+   "end": 68.42,
+   "line": "um homem conhecido por seus crimes.",
+   "scene": "Barrabás de perto, correntes, luz vermelha",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/chains.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -17
+   }
+  },
+  {
+   "id": "p23",
+   "start": 68.42,
+   "end": 70.74,
+   "line": "E a multidão escolheu Barrabás.",
+   "scene": "A multidão grita e ergue os punhos: BARRABÁS!",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.85,
+     "name": "cheer",
+     "gain": -12
+    },
+    {
+     "at": 1.1,
+     "name": "impact",
+     "gain": -12,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -14
+   }
+  },
+  {
+   "id": "p24",
+   "start": 70.74,
+   "end": 72.89,
+   "line": "Pilatos ainda tentou resistir,",
+   "scene": "Pilatos ergue a mão tentando acalmar; a multidão pressiona",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "murmur",
+     "gain": -14,
+     "dur": 2.0
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -15
+   }
+  },
+  {
+   "id": "p25",
+   "start": 72.89,
+   "end": 77.86,
+   "line": "mas o medo de perder o controle e enfrentar a pressão popular falou mais alto.",
+   "scene": "Perfil de Pilatos; sombras de punhos crescem atrás: MEDO",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -16,
+     "dur": 4.0
+    },
+    {
+     "at": 0.6,
+     "name": "heartbeat",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -16
+   }
+  },
+  {
+   "id": "p26",
+   "start": 77.86,
+   "end": 79.71,
+   "line": "Então, diante de todos,",
+   "scene": "Varanda: servo traz a bacia diante da multidão",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/steps_stone.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p27",
+   "start": 79.71,
+   "end": 80.93,
+   "line": "lavou as mãos,",
+   "scene": "Close: água do jarro sobre as mãos de Pilatos",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/water_pour.wav",
+     "gain": -6
+    },
+    {
+     "at": 0.6,
+     "name": "sfx/hands_wash.wav",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "p28",
+   "start": 80.93,
+   "end": 83.56,
+   "line": "tentando se isentar da responsabilidade.",
+   "scene": "Mãos pingando sobre a bacia; o reflexo escuro",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/drips.wav",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "p29",
+   "start": 83.56,
+   "end": 85.99,
+   "line": "Mas uma pergunta permanece até hoje:",
+   "scene": "A sede vazia, a bacia, a toalha, poeira na luz",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -28
+   }
+  },
+  {
+   "id": "p30",
+   "start": 85.99,
+   "end": 93.88,
+   "line": "De que adianta lavar as mãos, quando a consciência sabe que você está fazendo o que é errado?",
+   "scene": "Mãos ainda molhadas na penumbra; silêncio final",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "sfx/drips.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_palace.wav",
+    "gain": -36
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 9.89,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 9.89,
+   "end": 33.11,
+   "mood": "tension",
+   "intensity": 0.3
+  },
+  {
+   "start": 33.11,
+   "end": 44.28,
+   "mood": "dark",
+   "intensity": 0.35
+  },
+  {
+   "start": 44.28,
+   "end": 50.82,
+   "mood": "tension",
+   "intensity": 0.35
+  },
+  {
+   "start": 50.82,
+   "end": 56.46,
+   "mood": "mystery",
+   "intensity": 0.25
+  },
+  {
+   "start": 56.46,
+   "end": 65.29,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 65.29,
+   "end": 77.86,
+   "mood": "epic",
+   "intensity": 0.6
+  },
+  {
+   "start": 77.86,
+   "end": 83.56,
+   "mood": "sad",
+   "intensity": 0.8
+  },
+  {
+   "start": 83.56,
+   "end": 91.3,
+   "mood": "sad",
+   "intensity": 0.2
+  }
+ ]
+}

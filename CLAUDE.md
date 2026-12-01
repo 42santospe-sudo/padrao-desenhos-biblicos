@@ -38,6 +38,18 @@ O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` as
 - `projects/sete-tacas` — As 7 taças do Apocalipse (49 cenas, anjo derramando a taça como motivo recorrente,
   pares espelhados; peças reutilizáveis em `scenes/kit.js`: anjo com asas, taça, jorro, mar, dragão, besta, exército, cidade).
 
+- `projects/pilatos` — Pilatos: o homem que condenou um inocente. **Vertical 9:16 (1080×1920)** para Shorts/Reels/TikTok,
+  a pedido do usuário. Peças em `scenes/kit.js`: perfil de Pilatos (sem capuz, manto vermelho com fíbula), soldado com elmo,
+  pretório romano, varanda com multidão (`mob` com punhos e tochas), palácio de Herodes, mãos/jarro/bacia/água.
+  Narração com 2,6 s de silêncio acrescentado no fim (`input/voiceover_pad.mp3`) para a pergunta final "respirar".
+
+## Som próprio (sem arquivos de terceiros)
+- `python3 tools-extra/sons_palacio.py estudio estudio/projects/<slug>/sfx` sintetiza: água (jarro, mãos, gotas), passos em
+  pedra, passos de soldados, tecido, correntes, porta e ambientes em loop (palácio, Herodes/tochas, quarto à noite).
+  Normalize para −18 LUFS antes de usar (ver projeto pilatos).
+- `audio/mix.py` aceita caminho de arquivo tanto em `sfx` quanto em `amb` (ex.: `"amb": {"name": "sfx/amb_palace.wav"}`).
+- Conferência: a narração deve ficar 13–20 dB acima de música+efeitos (`mix.py --no-voice` gera só a cama para medir).
+
 ## Novo vídeo
 Crie `estudio/projects/<slug>` com `tools/new_project.py`, reaproveite `projects/judas/scenes/cast.js` e
 `scenes/sets/sets.js` (personagens com manto, perfil de Judas, palavras de impacto, cenários) e escreva novas cenas.
