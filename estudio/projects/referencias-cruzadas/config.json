@@ -1,0 +1,23 @@
+{
+ "title": "Referencias cruzadas a Biblia conta uma unica historia",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "dore",
+ "voiceover": "input/voiceover_pad.mp3",
+ "script": "input/script.txt",
+ "duration": 99.317,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0.8,
+ "fadeOut": 2.0,
+ "music": {
+  "enabled": true,
+  "gainDb": -11
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

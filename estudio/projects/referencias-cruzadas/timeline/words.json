@@ -1,0 +1,1100 @@
+{
+ "source": "whisper:small+script",
+ "words": [
+  {
+   "word": "Cada",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "linha",
+   "start": 0.24,
+   "end": 0.58
+  },
+  {
+   "word": "dessas",
+   "start": 0.58,
+   "end": 1.0
+  },
+  {
+   "word": "liga",
+   "start": 1.0,
+   "end": 1.58
+  },
+  {
+   "word": "um",
+   "start": 1.58,
+   "end": 1.86
+  },
+  {
+   "word": "versículo",
+   "start": 1.86,
+   "end": 2.32
+  },
+  {
+   "word": "da",
+   "start": 2.32,
+   "end": 2.52
+  },
+  {
+   "word": "Bíblia",
+   "start": 2.52,
+   "end": 2.9
+  },
+  {
+   "word": "a",
+   "start": 2.9,
+   "end": 3.14
+  },
+  {
+   "word": "outro.",
+   "start": 3.14,
+   "end": 3.48
+  },
+  {
+   "word": "São",
+   "start": 3.94,
+   "end": 4.16
+  },
+  {
+   "word": "63.779",
+   "start": 4.16,
+   "end": 6.96
+  },
+  {
+   "word": "ligações.",
+   "start": 6.96,
+   "end": 7.58
+  },
+  {
+   "word": "Esse",
+   "start": 8.16,
+   "end": 8.34
+  },
+  {
+   "word": "gráfico",
+   "start": 8.34,
+   "end": 8.74
+  },
+  {
+   "word": "impressionante,",
+   "start": 8.74,
+   "end": 9.66
+  },
+  {
+   "word": "criado",
+   "start": 9.88,
+   "end": 10.18
+  },
+  {
+   "word": "por",
+   "start": 10.18,
+   "end": 10.42
+  },
+  {
+   "word": "Christoph",
+   "start": 10.42,
+   "end": 10.88
+  },
+  {
+   "word": "Römhild",
+   "start": 10.88,
+   "end": 11.36
+  },
+  {
+   "word": "e",
+   "start": 11.36,
+   "end": 11.62
+  },
+  {
+   "word": "Chris",
+   "start": 11.62,
+   "end": 11.88
+  },
+  {
+   "word": "Harrison,",
+   "start": 11.88,
+   "end": 12.3
+  },
+  {
+   "word": "revela",
+   "start": 12.82,
+   "end": 13.14
+  },
+  {
+   "word": "milhares",
+   "start": 13.14,
+   "end": 13.74
+  },
+  {
+   "word": "de",
+   "start": 13.74,
+   "end": 13.86
+  },
+  {
+   "word": "conexões",
+   "start": 13.86,
+   "end": 14.42
+  },
+  {
+   "word": "entre",
+   "start": 14.42,
+   "end": 14.74
+  },
+  {
+   "word": "os",
+   "start": 14.74,
+   "end": 14.96
+  },
+  {
+   "word": "1.189",
+   "start": 14.96,
+   "end": 15.86
+  },
+  {
+   "word": "capítulos",
+   "start": 15.86,
+   "end": 16.8
+  },
+  {
+   "word": "das",
+   "start": 16.8,
+   "end": 17.0
+  },
+  {
+   "word": "Escrituras.",
+   "start": 17.0,
+   "end": 17.56
+  },
+  {
+   "word": "Mas",
+   "start": 18.02,
+   "end": 18.2
+  },
+  {
+   "word": "o",
+   "start": 18.2,
+   "end": 18.32
+  },
+  {
+   "word": "mais",
+   "start": 18.32,
+   "end": 18.52
+  },
+  {
+   "word": "surpreendente",
+   "start": 18.52,
+   "end": 19.3
+  },
+  {
+   "word": "é",
+   "start": 19.3,
+   "end": 19.6
+  },
+  {
+   "word": "que",
+   "start": 19.6,
+   "end": 19.68
+  },
+  {
+   "word": "algumas",
+   "start": 19.68,
+   "end": 20.0
+  },
+  {
+   "word": "dessas",
+   "start": 20.0,
+   "end": 20.32
+  },
+  {
+   "word": "ligações",
+   "start": 20.32,
+   "end": 20.88
+  },
+  {
+   "word": "atravessam",
+   "start": 20.88,
+   "end": 21.52
+  },
+  {
+   "word": "séculos,",
+   "start": 21.52,
+   "end": 22.1
+  },
+  {
+   "word": "conectando",
+   "start": 22.52,
+   "end": 23.04
+  },
+  {
+   "word": "antigas",
+   "start": 23.04,
+   "end": 23.52
+  },
+  {
+   "word": "profecias",
+   "start": 23.52,
+   "end": 24.12
+  },
+  {
+   "word": "a",
+   "start": 24.12,
+   "end": 24.42
+  },
+  {
+   "word": "acontecimentos",
+   "start": 24.42,
+   "end": 25.06
+  },
+  {
+   "word": "da",
+   "start": 25.06,
+   "end": 25.34
+  },
+  {
+   "word": "vida",
+   "start": 25.34,
+   "end": 25.54
+  },
+  {
+   "word": "de",
+   "start": 25.54,
+   "end": 25.74
+  },
+  {
+   "word": "Jesus.",
+   "start": 25.74,
+   "end": 26.0
+  },
+  {
+   "word": "Cerca",
+   "start": 26.56,
+   "end": 27.06
+  },
+  {
+   "word": "de",
+   "start": 27.06,
+   "end": 27.2
+  },
+  {
+   "word": "700",
+   "start": 27.2,
+   "end": 27.66
+  },
+  {
+   "word": "anos",
+   "start": 27.66,
+   "end": 28.22
+  },
+  {
+   "word": "antes",
+   "start": 28.22,
+   "end": 28.7
+  },
+  {
+   "word": "de",
+   "start": 28.7,
+   "end": 28.92
+  },
+  {
+   "word": "Cristo",
+   "start": 28.92,
+   "end": 29.18
+  },
+  {
+   "word": "nascer,",
+   "start": 29.18,
+   "end": 29.66
+  },
+  {
+   "word": "o",
+   "start": 30.02,
+   "end": 30.12
+  },
+  {
+   "word": "profeta",
+   "start": 30.12,
+   "end": 30.46
+  },
+  {
+   "word": "Miqueias",
+   "start": 30.46,
+   "end": 31.04
+  },
+  {
+   "word": "anunciou",
+   "start": 31.04,
+   "end": 31.56
+  },
+  {
+   "word": "que",
+   "start": 31.56,
+   "end": 31.7
+  },
+  {
+   "word": "o",
+   "start": 31.7,
+   "end": 31.76
+  },
+  {
+   "word": "Messias",
+   "start": 31.76,
+   "end": 32.16
+  },
+  {
+   "word": "viria",
+   "start": 32.16,
+   "end": 32.56
+  },
+  {
+   "word": "de",
+   "start": 32.56,
+   "end": 32.68
+  },
+  {
+   "word": "Belém,",
+   "start": 32.68,
+   "end": 33.06
+  },
+  {
+   "word": "e",
+   "start": 33.34,
+   "end": 33.58
+  },
+  {
+   "word": "Mateus",
+   "start": 33.58,
+   "end": 34.0
+  },
+  {
+   "word": "registra",
+   "start": 34.0,
+   "end": 34.5
+  },
+  {
+   "word": "o",
+   "start": 34.5,
+   "end": 34.6
+  },
+  {
+   "word": "cumprimento",
+   "start": 34.6,
+   "end": 35.08
+  },
+  {
+   "word": "dessa",
+   "start": 35.08,
+   "end": 35.4
+  },
+  {
+   "word": "profecia.",
+   "start": 35.4,
+   "end": 35.94
+  },
+  {
+   "word": "Zacarias",
+   "start": 36.54,
+   "end": 37.02
+  },
+  {
+   "word": "anunciou",
+   "start": 37.02,
+   "end": 37.6
+  },
+  {
+   "word": "que",
+   "start": 37.6,
+   "end": 37.74
+  },
+  {
+   "word": "um",
+   "start": 37.74,
+   "end": 37.84
+  },
+  {
+   "word": "rei",
+   "start": 37.84,
+   "end": 38.14
+  },
+  {
+   "word": "chegaria",
+   "start": 38.14,
+   "end": 38.58
+  },
+  {
+   "word": "montado",
+   "start": 38.58,
+   "end": 39.04
+  },
+  {
+   "word": "em",
+   "start": 39.04,
+   "end": 39.16
+  },
+  {
+   "word": "um",
+   "start": 39.16,
+   "end": 39.28
+  },
+  {
+   "word": "jumento.",
+   "start": 39.28,
+   "end": 39.8
+  },
+  {
+   "word": "Séculos",
+   "start": 40.2,
+   "end": 40.66
+  },
+  {
+   "word": "depois,",
+   "start": 40.66,
+   "end": 41.0
+  },
+  {
+   "word": "Jesus",
+   "start": 41.52,
+   "end": 41.86
+  },
+  {
+   "word": "entrou",
+   "start": 41.86,
+   "end": 42.34
+  },
+  {
+   "word": "em",
+   "start": 42.34,
+   "end": 42.46
+  },
+  {
+   "word": "Jerusalém",
+   "start": 42.46,
+   "end": 42.98
+  },
+  {
+   "word": "exatamente",
+   "start": 42.98,
+   "end": 43.68
+  },
+  {
+   "word": "dessa",
+   "start": 43.68,
+   "end": 44.2
+  },
+  {
+   "word": "maneira.",
+   "start": 44.2,
+   "end": 44.64
+  },
+  {
+   "word": "O",
+   "start": 45.1,
+   "end": 45.22
+  },
+  {
+   "word": "Salmo",
+   "start": 45.22,
+   "end": 45.48
+  },
+  {
+   "word": "22",
+   "start": 45.48,
+   "end": 45.96
+  },
+  {
+   "word": "descreveu",
+   "start": 45.96,
+   "end": 46.62
+  },
+  {
+   "word": "algo",
+   "start": 46.62,
+   "end": 46.82
+  },
+  {
+   "word": "ainda",
+   "start": 46.82,
+   "end": 47.08
+  },
+  {
+   "word": "mais",
+   "start": 47.08,
+   "end": 47.5
+  },
+  {
+   "word": "impressionante.",
+   "start": 47.5,
+   "end": 48.24
+  },
+  {
+   "word": "Suas",
+   "start": 48.76,
+   "end": 49.02
+  },
+  {
+   "word": "vestes",
+   "start": 49.02,
+   "end": 49.48
+  },
+  {
+   "word": "seriam",
+   "start": 49.48,
+   "end": 49.82
+  },
+  {
+   "word": "divididas",
+   "start": 49.82,
+   "end": 50.5
+  },
+  {
+   "word": "e",
+   "start": 50.5,
+   "end": 50.76
+  },
+  {
+   "word": "sortes",
+   "start": 50.76,
+   "end": 51.18
+  },
+  {
+   "word": "seriam",
+   "start": 51.18,
+   "end": 51.62
+  },
+  {
+   "word": "lançadas",
+   "start": 51.62,
+   "end": 52.12
+  },
+  {
+   "word": "sobre",
+   "start": 52.12,
+   "end": 52.38
+  },
+  {
+   "word": "elas.",
+   "start": 52.38,
+   "end": 52.68
+  },
+  {
+   "word": "Isso",
+   "start": 53.2,
+   "end": 53.4
+  },
+  {
+   "word": "aconteceu",
+   "start": 53.4,
+   "end": 53.94
+  },
+  {
+   "word": "durante",
+   "start": 53.94,
+   "end": 54.26
+  },
+  {
+   "word": "a",
+   "start": 54.26,
+   "end": 54.4
+  },
+  {
+   "word": "crucificação.",
+   "start": 54.4,
+   "end": 55.04
+  },
+  {
+   "word": "O",
+   "start": 55.04,
+   "end": 55.62
+  },
+  {
+   "word": "Salmo",
+   "start": 55.62,
+   "end": 55.9
+  },
+  {
+   "word": "34",
+   "start": 55.9,
+   "end": 56.46
+  },
+  {
+   "word": "anunciou",
+   "start": 56.46,
+   "end": 57.24
+  },
+  {
+   "word": "que",
+   "start": 57.24,
+   "end": 57.38
+  },
+  {
+   "word": "nenhum",
+   "start": 57.38,
+   "end": 57.7
+  },
+  {
+   "word": "dos",
+   "start": 57.7,
+   "end": 57.92
+  },
+  {
+   "word": "seus",
+   "start": 57.92,
+   "end": 58.06
+  },
+  {
+   "word": "ossos",
+   "start": 58.06,
+   "end": 58.5
+  },
+  {
+   "word": "seria",
+   "start": 58.5,
+   "end": 58.74
+  },
+  {
+   "word": "quebrado,",
+   "start": 58.74,
+   "end": 59.28
+  },
+  {
+   "word": "e",
+   "start": 59.66,
+   "end": 59.84
+  },
+  {
+   "word": "João",
+   "start": 59.84,
+   "end": 60.08
+  },
+  {
+   "word": "relaciona",
+   "start": 60.08,
+   "end": 60.72
+  },
+  {
+   "word": "esse",
+   "start": 60.72,
+   "end": 60.82
+  },
+  {
+   "word": "acontecimento",
+   "start": 60.82,
+   "end": 61.46
+  },
+  {
+   "word": "diretamente",
+   "start": 61.46,
+   "end": 62.34
+  },
+  {
+   "word": "a",
+   "start": 62.34,
+   "end": 62.52
+  },
+  {
+   "word": "Jesus.",
+   "start": 62.52,
+   "end": 62.76
+  },
+  {
+   "word": "Isaías",
+   "start": 63.32,
+   "end": 63.98
+  },
+  {
+   "word": "escreveu",
+   "start": 63.98,
+   "end": 64.54
+  },
+  {
+   "word": "uma",
+   "start": 64.54,
+   "end": 64.66
+  },
+  {
+   "word": "promessa",
+   "start": 64.66,
+   "end": 65.08
+  },
+  {
+   "word": "poderosa.",
+   "start": 65.08,
+   "end": 65.88
+  },
+  {
+   "word": "Pelas",
+   "start": 65.88,
+   "end": 66.52
+  },
+  {
+   "word": "suas",
+   "start": 66.52,
+   "end": 66.84
+  },
+  {
+   "word": "feridas,",
+   "start": 66.84,
+   "end": 67.42
+  },
+  {
+   "word": "seríamos",
+   "start": 67.72,
+   "end": 68.08
+  },
+  {
+   "word": "curados.",
+   "start": 68.08,
+   "end": 68.6
+  },
+  {
+   "word": "Séculos",
+   "start": 69.12,
+   "end": 69.62
+  },
+  {
+   "word": "depois,",
+   "start": 69.62,
+   "end": 70.02
+  },
+  {
+   "word": "Pedro",
+   "start": 70.5,
+   "end": 70.74
+  },
+  {
+   "word": "apontou",
+   "start": 70.74,
+   "end": 71.2
+  },
+  {
+   "word": "para",
+   "start": 71.2,
+   "end": 71.4
+  },
+  {
+   "word": "Cristo",
+   "start": 71.4,
+   "end": 71.8
+  },
+  {
+   "word": "como",
+   "start": 71.8,
+   "end": 72.12
+  },
+  {
+   "word": "cumprimento",
+   "start": 72.12,
+   "end": 72.74
+  },
+  {
+   "word": "dessas",
+   "start": 72.74,
+   "end": 73.04
+  },
+  {
+   "word": "palavras.",
+   "start": 73.04,
+   "end": 73.52
+  },
+  {
+   "word": "Percebe",
+   "start": 74.04,
+   "end": 74.5
+  },
+  {
+   "word": "o",
+   "start": 74.5,
+   "end": 74.62
+  },
+  {
+   "word": "que",
+   "start": 74.62,
+   "end": 74.64
+  },
+  {
+   "word": "isso",
+   "start": 74.64,
+   "end": 74.82
+  },
+  {
+   "word": "revela?",
+   "start": 74.82,
+   "end": 75.3
+  },
+  {
+   "word": "A",
+   "start": 75.68,
+   "end": 75.82
+  },
+  {
+   "word": "Bíblia",
+   "start": 75.82,
+   "end": 76.16
+  },
+  {
+   "word": "não",
+   "start": 76.16,
+   "end": 76.34
+  },
+  {
+   "word": "é",
+   "start": 76.34,
+   "end": 76.56
+  },
+  {
+   "word": "um",
+   "start": 76.56,
+   "end": 76.64
+  },
+  {
+   "word": "conjunto",
+   "start": 76.64,
+   "end": 77.0
+  },
+  {
+   "word": "de",
+   "start": 77.0,
+   "end": 77.24
+  },
+  {
+   "word": "histórias",
+   "start": 77.24,
+   "end": 77.62
+  },
+  {
+   "word": "desconectadas.",
+   "start": 77.62,
+   "end": 78.44
+  },
+  {
+   "word": "É",
+   "start": 78.86,
+   "end": 79.02
+  },
+  {
+   "word": "uma",
+   "start": 79.02,
+   "end": 79.16
+  },
+  {
+   "word": "única",
+   "start": 79.16,
+   "end": 79.6
+  },
+  {
+   "word": "história,",
+   "start": 79.6,
+   "end": 80.1
+  },
+  {
+   "word": "construída",
+   "start": 80.42,
+   "end": 81.0
+  },
+  {
+   "word": "ao",
+   "start": 81.0,
+   "end": 81.16
+  },
+  {
+   "word": "longo",
+   "start": 81.16,
+   "end": 81.38
+  },
+  {
+   "word": "dos",
+   "start": 81.38,
+   "end": 81.54
+  },
+  {
+   "word": "séculos,",
+   "start": 81.54,
+   "end": 81.98
+  },
+  {
+   "word": "apontando",
+   "start": 81.98,
+   "end": 82.76
+  },
+  {
+   "word": "para",
+   "start": 82.76,
+   "end": 83.0
+  },
+  {
+   "word": "Jesus.",
+   "start": 83.0,
+   "end": 83.32
+  },
+  {
+   "word": "E",
+   "start": 83.74,
+   "end": 84.0
+  },
+  {
+   "word": "se",
+   "start": 84.0,
+   "end": 84.14
+  },
+  {
+   "word": "Deus",
+   "start": 84.14,
+   "end": 84.36
+  },
+  {
+   "word": "cumpriu",
+   "start": 84.36,
+   "end": 84.84
+  },
+  {
+   "word": "aquilo",
+   "start": 84.84,
+   "end": 85.06
+  },
+  {
+   "word": "que",
+   "start": 85.06,
+   "end": 85.3
+  },
+  {
+   "word": "prometeu",
+   "start": 85.3,
+   "end": 85.8
+  },
+  {
+   "word": "sobre",
+   "start": 85.8,
+   "end": 86.02
+  },
+  {
+   "word": "seu",
+   "start": 86.02,
+   "end": 86.2
+  },
+  {
+   "word": "Filho,",
+   "start": 86.2,
+   "end": 86.54
+  },
+  {
+   "word": "podemos",
+   "start": 86.84,
+   "end": 87.16
+  },
+  {
+   "word": "confiar",
+   "start": 87.16,
+   "end": 87.7
+  },
+  {
+   "word": "que",
+   "start": 87.7,
+   "end": 87.88
+  },
+  {
+   "word": "todas",
+   "start": 87.88,
+   "end": 88.24
+  },
+  {
+   "word": "as",
+   "start": 88.24,
+   "end": 88.5
+  },
+  {
+   "word": "suas",
+   "start": 88.5,
+   "end": 88.66
+  },
+  {
+   "word": "promessas",
+   "start": 88.66,
+   "end": 89.3
+  },
+  {
+   "word": "encontram",
+   "start": 89.3,
+   "end": 89.78
+  },
+  {
+   "word": "em",
+   "start": 89.78,
+   "end": 89.96
+  },
+  {
+   "word": "Cristo",
+   "start": 89.96,
+   "end": 90.38
+  },
+  {
+   "word": "o",
+   "start": 90.38,
+   "end": 90.72
+  },
+  {
+   "word": "seu",
+   "start": 90.72,
+   "end": 90.96
+  },
+  {
+   "word": "sim.",
+   "start": 90.96,
+   "end": 91.22
+  },
+  {
+   "word": "Guarde",
+   "start": 91.64,
+   "end": 92.04
+  },
+  {
+   "word": "este",
+   "start": 92.04,
+   "end": 92.16
+  },
+  {
+   "word": "vídeo",
+   "start": 92.16,
+   "end": 92.54
+  },
+  {
+   "word": "e",
+   "start": 92.54,
+   "end": 92.76
+  },
+  {
+   "word": "leia",
+   "start": 92.76,
+   "end": 93.0
+  },
+  {
+   "word": "essas",
+   "start": 93.0,
+   "end": 93.18
+  },
+  {
+   "word": "cinco",
+   "start": 93.18,
+   "end": 93.52
+  },
+  {
+   "word": "passagens",
+   "start": 93.52,
+   "end": 94.08
+  },
+  {
+   "word": "lado",
+   "start": 94.08,
+   "end": 94.36
+  },
+  {
+   "word": "a",
+   "start": 94.36,
+   "end": 94.52
+  },
+  {
+   "word": "lado.",
+   "start": 94.52,
+   "end": 94.78
+  }
+ ]
+}

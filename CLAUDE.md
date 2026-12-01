@@ -43,6 +43,13 @@ O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` as
   pretório romano, varanda com multidão (`mob` com punhos e tochas), palácio de Herodes, mãos/jarro/bacia/água.
   Narração com 2,6 s de silêncio acrescentado no fim (`input/voiceover_pad.mp3`) para a pergunta final "respirar".
 
+- `projects/referencias-cruzadas` — Referências cruzadas: a Bíblia conta uma única história (16:9, 99 s; narração de 95 s
+  + 4 s de cartão final em `input/voiceover_pad.mp3`). Peças em `scenes/xref.js`: gráfico de arcos de Harrison/Römhild
+  (1.189 capítulos, 63.779 arcos gerados em cache; versões arco-íris e dourada; barras dos capítulos; arco destacado
+  `hlArc` entre dois capítulos), pergaminho, pena, lira, Belém, jumento + Jesus montado, ramos de palmeira, cruz simbólica,
+  Gólgota, Bíblia aberta, vela. Sons em `tools-extra/sons_referencias.py` (boom, pulsos de rede, varredura, pena, dados, cascos…).
+  Níveis: música −11, efeitos −6 → narração ~14 dB acima da cama.
+
 ## Som próprio (sem arquivos de terceiros)
 - `python3 tools-extra/sons_palacio.py estudio estudio/projects/<slug>/sfx` sintetiza: água (jarro, mãos, gotas), passos em
   pedra, passos de soldados, tecido, correntes, porta e ambientes em loop (palácio, Herodes/tochas, quarto à noite).

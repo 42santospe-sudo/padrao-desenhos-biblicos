@@ -1,0 +1,884 @@
+{
+ "title": "Referências cruzadas: a Bíblia conta uma única história",
+ "duration": 99.317,
+ "shots": [
+  {
+   "id": "r01",
+   "start": 0.0,
+   "end": 3.79,
+   "line": "Cada linha dessas liga um versículo da Bíblia a outro.",
+   "scene": "3D: o gráfico monumental de arcos na escuridão; câmera se aproxima devagar",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/boom.wav",
+     "gain": -6
+    },
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -20,
+     "dur": 3.6
+    },
+    {
+     "at": 0.4,
+     "name": "sfx/net_pulses.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_network.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r02",
+   "start": 3.79,
+   "end": 8.01,
+   "line": "São 63.779 ligações.",
+   "scene": "Close nos arcos; contador sobe até 63.779 LIGAÇÕES",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.42,
+     "name": "counter",
+     "gain": -18,
+     "dur": 2.6
+    },
+    {
+     "at": 3.12,
+     "name": "sfx/boom.wav",
+     "gain": -8
+    },
+    {
+     "at": 3.15,
+     "name": "stinger",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_network.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r03",
+   "start": 8.01,
+   "end": 12.67,
+   "line": "Esse gráfico impressionante, criado por Christoph Römhild e Chris Harrison,",
+   "scene": "O gráfico inteiro aparece (recuo); créditos de Chris Harrison e Christoph Römhild",
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/arc_sweep.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_network.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r04",
+   "start": 12.67,
+   "end": 17.87,
+   "line": "revela milhares de conexões entre os 1.189 capítulos das Escrituras.",
+   "scene": "Rasante pela base: as 1.189 barras dos capítulos acendem em sequência",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -16,
+     "pitch": 0.7
+    },
+    {
+     "at": 0.3,
+     "name": "sfx/net_pulses.wav",
+     "gain": -14
+    },
+    {
+     "at": 2.25,
+     "name": "sfx/boom.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_network.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r05",
+   "start": 17.87,
+   "end": 22.37,
+   "line": "Mas o mais surpreendente é que algumas dessas ligações atravessam séculos,",
+   "scene": "Um arco longo acende em ouro, do Antigo ao Novo Testamento",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -20,
+     "dur": 2.4
+    },
+    {
+     "at": 2.6,
+     "name": "sfx/arc_sweep.wav",
+     "gain": -10
+    },
+    {
+     "at": 3.4,
+     "name": "shimmer",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_network.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r06",
+   "start": 22.37,
+   "end": 26.41,
+   "line": "conectando antigas profecias a acontecimentos da vida de Jesus.",
+   "scene": "Pergaminho antigo à esquerda; a luz viaja até a silhueta de Jesus à direita",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "sfx/scroll.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "sfx/arc_sweep.wav",
+     "gain": -12
+    },
+    {
+     "at": 3.2,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "r07",
+   "start": 26.41,
+   "end": 29.87,
+   "line": "Cerca de 700 anos antes de Cristo nascer,",
+   "scene": "Miqueias de perfil, à luz da lamparina: 700 ANOS",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.75,
+     "name": "sfx/boom.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "sfx/quill.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_chamber.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r08",
+   "start": 29.87,
+   "end": 33.19,
+   "line": "o profeta Miqueias anunciou que o Messias viria de Belém,",
+   "scene": "Belém antiga na colina, à noite; casas de pedra, estrela: BELÉM",
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "wind",
+     "gain": -24,
+     "dur": 3.0
+    },
+    {
+     "at": 2.75,
+     "name": "sfx/boom.wav",
+     "gain": -12
+    },
+    {
+     "at": 2.8,
+     "name": "ding",
+     "gain": -20,
+     "pitch": 0.8
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_night.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "r09",
+   "start": 33.19,
+   "end": 36.39,
+   "line": "e Mateus registra o cumprimento dessa profecia.",
+   "scene": "Casa em Belém: Maria com o menino, José; luz da estrela pela janela; arco dourado se fecha",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "sfx/arc_sweep.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_night.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "r10",
+   "start": 36.39,
+   "end": 40.05,
+   "line": "Zacarias anunciou que um rei chegaria montado em um jumento.",
+   "scene": "Zacarias no alto do monte, ao entardecer, aponta para Jerusalém: UM REI",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "wind",
+     "gain": -22,
+     "dur": 3.4
+    },
+    {
+     "at": 1.42,
+     "name": "sfx/boom.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "r11",
+   "start": 40.05,
+   "end": 43.0,
+   "line": "Séculos depois, Jesus entrou em Jerusalém",
+   "scene": "Plano aberto: Jesus entra pela porta de Jerusalém montado num jumento; a multidão observa",
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.5
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/hooves.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.3,
+     "name": "murmur",
+     "gain": -18,
+     "dur": 2.6
+    },
+    {
+     "at": 0.8,
+     "name": "sfx/palms.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r12",
+   "start": 43.0,
+   "end": 44.95,
+   "line": "exatamente dessa maneira.",
+   "scene": "Mais perto: Jesus no jumento passa; ramos de palmeira e mantos no caminho; arco dourado",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/hooves.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.2,
+     "name": "cheer",
+     "gain": -22
+    },
+    {
+     "at": 0.4,
+     "name": "sfx/palms.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -20
+   }
+  },
+  {
+   "id": "r13",
+   "start": 44.95,
+   "end": 48.61,
+   "line": "O Salmo 22 descreveu algo ainda mais impressionante.",
+   "scene": "Pergaminho dos salmos se desenrola ao lado de uma lira: SALMO 22",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/scroll.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "sfx/boom.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_chamber.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "r14",
+   "start": 48.61,
+   "end": 53.05,
+   "line": "Suas vestes seriam divididas e sortes seriam lançadas sobre elas.",
+   "scene": "Soldados romanos ajoelhados lançam sortes sobre a túnica; só a base da cruz aparece",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/cloth.wav",
+     "gain": -14
+    },
+    {
+     "at": 2.1,
+     "name": "sfx/dice.wav",
+     "gain": -8
+    },
+    {
+     "at": 3.3,
+     "name": "sfx/dice.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "r15",
+   "start": 53.05,
+   "end": 55.06,
+   "line": "Isso aconteceu durante a crucificação.",
+   "scene": "Gólgota ao longe: três cruzes sob o céu escuro",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "thunder",
+     "gain": -22
+    },
+    {
+     "at": 0.2,
+     "name": "sfx/boom.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "r16",
+   "start": 55.06,
+   "end": 59.51,
+   "line": "O Salmo 34 anunciou que nenhum dos seus ossos seria quebrado,",
+   "scene": "A cruz em contra-plongée, nuvens abrindo, luz natural: NENHUM OSSO QUEBRADO",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "wind",
+     "gain": -22,
+     "dur": 4.0
+    },
+    {
+     "at": 2.95,
+     "name": "sfx/boom.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r17",
+   "start": 59.51,
+   "end": 63.17,
+   "line": "e João relaciona esse acontecimento diretamente a Jesus.",
+   "scene": "Ao pé da cruz, o soldado baixa a lança e se afasta; arco dourado liga as Escrituras",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "sfx/steps_soldiers.wav",
+     "gain": -14
+    },
+    {
+     "at": 1.0,
+     "name": "sfx/arc_sweep.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "r18",
+   "start": 63.17,
+   "end": 65.9,
+   "line": "Isaías escreveu uma promessa poderosa.",
+   "scene": "Isaías escreve no pergaminho à luz da lamparina",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/quill.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_chamber.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r19",
+   "start": 65.9,
+   "end": 68.97,
+   "line": "Pelas suas feridas, seríamos curados.",
+   "scene": "Jesus na cruz em silhueta; luz atravessa as nuvens: PELAS SUAS FERIDAS",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -16
+    },
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -22
+    },
+    {
+     "at": 1.8,
+     "name": "sfx/boom.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r20",
+   "start": 68.97,
+   "end": 73.89,
+   "line": "Séculos depois, Pedro apontou para Cristo como cumprimento dessas palavras.",
+   "scene": "Pedro, já idoso, escreve sua carta; arco dourado do profeta ao apóstolo",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "sfx/quill.wav",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "sfx/arc_sweep.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_chamber.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "r21",
+   "start": 73.89,
+   "end": 75.53,
+   "line": "Percebe o que isso revela?",
+   "scene": "De volta ao gráfico, a câmera recua: a rede inteira",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/boom.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.1,
+     "name": "sfx/net_pulses.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_network.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "r22",
+   "start": 75.53,
+   "end": 78.71,
+   "line": "A Bíblia não é um conjunto de histórias desconectadas.",
+   "scene": "Os arcos se apagam e os livros se afastam, soltos",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/unplug.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "whoosh",
+     "gain": -22,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_network.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r23",
+   "start": 78.71,
+   "end": 83.59,
+   "line": "É uma única história, construída ao longo dos séculos, apontando para Jesus.",
+   "scene": "Tudo se reconecta em ouro e converge para um ponto de luz no centro: UMA ÚNICA HISTÓRIA",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 0.6
+    },
+    {
+     "at": 0.15,
+     "name": "sfx/boom.wav",
+     "gain": -8
+    },
+    {
+     "at": 0.4,
+     "name": "sfx/arc_sweep.wav",
+     "gain": -10
+    },
+    {
+     "at": 4.15,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_network.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "r24",
+   "start": 83.59,
+   "end": 86.69,
+   "line": "E se Deus cumpriu aquilo que prometeu sobre seu Filho,",
+   "scene": "Bíblia aberta à luz de vela; uma página vira devagar",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "sfx/page.wav",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_chamber.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r25",
+   "start": 86.69,
+   "end": 91.49,
+   "line": "podemos confiar que todas as suas promessas encontram em Cristo o seu sim.",
+   "scene": "Perto das páginas, a luz sobe do livro: O SEU SIM",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -22,
+     "dur": 3.6
+    },
+    {
+     "at": 4.05,
+     "name": "sfx/boom.wav",
+     "gain": -10
+    },
+    {
+     "at": 4.1,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_chamber.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r26",
+   "start": 91.49,
+   "end": 95.03,
+   "line": "Guarde este vídeo e leia essas cinco passagens lado a lado.",
+   "scene": "As cinco passagens lado a lado sobre a Bíblia, ligadas por arcos dourados",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1.35,
+     "name": "blip",
+     "gain": -20
+    },
+    {
+     "at": 1.6500000000000001,
+     "name": "blip",
+     "gain": -20
+    },
+    {
+     "at": 1.9500000000000002,
+     "name": "blip",
+     "gain": -20
+    },
+    {
+     "at": 2.25,
+     "name": "blip",
+     "gain": -20
+    },
+    {
+     "at": 2.55,
+     "name": "blip",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_chamber.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r27",
+   "start": 95.03,
+   "end": 99.317,
+   "line": "",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.5
+   },
+   "scene": "Encerramento: Bíblia aberta, luz suave: A BÍBLIA CONTA UMA ÚNICA HISTÓRIA. E O CENTRO DELA É JESUS.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/boom.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "shimmer",
+     "gain": -14
+    },
+    {
+     "at": 1.75,
+     "name": "sfx/boom.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_chamber.wav",
+    "gain": -28
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 17.87,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 17.87,
+   "end": 26.41,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 26.41,
+   "end": 44.95,
+   "mood": "hopeful",
+   "intensity": 0.3
+  },
+  {
+   "start": 44.95,
+   "end": 73.89,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 73.89,
+   "end": 78.71,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 78.71,
+   "end": 83.59,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "start": 83.59,
+   "end": 99.317,
+   "mood": "epic",
+   "intensity": 0.5
+  }
+ ]
+}
