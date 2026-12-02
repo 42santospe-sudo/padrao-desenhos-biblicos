@@ -1,0 +1,900 @@
+{
+ "title": "Deus deixou uma mensagem no seu corpo?",
+ "duration": 80.9,
+ "shots": [
+  {
+   "id": "m01",
+   "start": 0.0,
+   "end": 2.99,
+   "line": "Existem 33 vértebras na sua coluna,",
+   "scene": "3D: coluna girando no escuro, 33 vértebras acendem; contador 33",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -12,
+     "pitch": 0.45
+    },
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -24,
+     "dur": 3.0
+    },
+    {
+     "at": 0.45,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.6318181818181818,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.8136363636363637,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.9954545454545454,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.1772727272727272,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.3590909090909091,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.5409090909090908,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.7227272727272727,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.9045454545454545,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 2.0863636363636364,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    },
+    {
+     "at": 2.2681818181818185,
+     "name": "sfx/tick_glass.wav",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "m02",
+   "start": 2.99,
+   "end": 6.33,
+   "line": "e Jesus viveu aproximadamente 33 anos.",
+   "scene": "A coluna de luz vira Jesus no monte: 33 ANOS",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/glory.wav",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "impact",
+     "gain": -18,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m03",
+   "start": 6.33,
+   "end": 9.85,
+   "line": "Será que existe uma mensagem espiritual escondida nesse número?",
+   "scene": "Jesus pequeno no cume sob as estrelas, feixe de luz: UMA MENSAGEM?",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -22,
+     "pitch": 0.5
+    },
+    {
+     "at": 0.8,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m04",
+   "start": 9.85,
+   "end": 14.79,
+   "line": "Pode parecer coincidência, mas seu corpo guarda detalhes impressionantes.",
+   "scene": "Corpo em holograma com varredura e coluna: COINCIDÊNCIA?",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/scan.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "m05",
+   "start": 14.79,
+   "end": 17.35,
+   "line": "Você possui 12 pares de costelas,",
+   "scene": "Tórax: 12 pares de costelas acendem par a par, contador 12",
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -18,
+     "pitch": 0.8
+    },
+    {
+     "at": 0.4,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.53,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.66,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.79,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.92,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.05,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.1800000000000002,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.31,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.44,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.5699999999999998,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.7000000000000002,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.83,
+     "name": "sfx/tick_glass.wav",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "m06",
+   "start": 17.35,
+   "end": 21.55,
+   "line": "e o número 12 aparece diversas vezes na Bíblia, nos apóstolos,",
+   "scene": "Jesus e os 12 apóstolos à mesa: 12",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -16,
+     "pitch": 0.7
+    },
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m07",
+   "start": 21.55,
+   "end": 23.18,
+   "line": "nas tribos de Israel e",
+   "scene": "As 12 tribos acampadas no deserto à noite, fogueiras",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -22,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "m08",
+   "start": 23.18,
+   "end": 25.09,
+   "line": "nas portas da Nova Jerusalém.",
+   "scene": "Nova Jerusalém: 12 portas de luz acendem",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/glory.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "m09",
+   "start": 25.09,
+   "end": 26.41,
+   "line": "Mas não para por aí!",
+   "scene": "Mergulho no peito do holograma",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -14,
+     "dur": 1.3
+    },
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -12,
+     "dur": 1.0,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "m10",
+   "start": 26.41,
+   "end": 29.34,
+   "line": "Seu coração bate sem que você precise ordenar.",
+   "scene": "Coração batendo, ECG no rodapé",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -14,
+     "pitch": 0.5
+    },
+    {
+     "at": 0.1,
+     "name": "heartbeat",
+     "gain": -6,
+     "bpm": 66
+    },
+    {
+     "at": 1.009090909090909,
+     "name": "heartbeat",
+     "gain": -6,
+     "bpm": 66
+    },
+    {
+     "at": 1.9181818181818182,
+     "name": "heartbeat",
+     "gain": -6,
+     "bpm": 66
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m11",
+   "start": 29.34,
+   "end": 31.44,
+   "line": "Seu cérebro continua trabalhando",
+   "scene": "Cérebro em holograma com sinapses acendendo",
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/neural.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -22,
+     "pitch": 1.2
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "m12",
+   "start": 31.44,
+   "end": 32.74,
+   "line": "enquanto você dorme,",
+   "scene": "Pessoa dormindo à luz da lua, mente acesa",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/neural.wav",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -22
+   }
+  },
+  {
+   "id": "m13",
+   "start": 32.74,
+   "end": 35.14,
+   "line": "e até suas lágrimas mudam de composição",
+   "scene": "Perfil: uma lágrima escorre",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "slowmo",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m14",
+   "start": 35.14,
+   "end": 37.13,
+   "line": "dependendo das emoções que sente.",
+   "scene": "Câmera lenta: a lágrima cai e toca a água",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "freeze",
+     "gain": -20
+    },
+    {
+     "at": 1.4,
+     "name": "sfx/drop.wav",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -30
+   }
+  },
+  {
+   "id": "m15",
+   "start": 37.13,
+   "end": 40.41,
+   "line": "Seu corpo é uma verdadeira obra da criação.",
+   "scene": "Corpo inteiro em luz dourada com círculo e quadrado: OBRA DA CRIAÇÃO",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/glory.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.9,
+     "name": "impact",
+     "gain": -16,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m16",
+   "start": 40.41,
+   "end": 44.74,
+   "line": "Existe também o nervo vago, que conecta o cérebro a diversos órgãos",
+   "scene": "Sistema nervoso; o nervo vago se acende do cérebro aos órgãos: NERVO VAGO",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/scan.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.9,
+     "name": "sfx/neural.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.9,
+     "name": "powerup",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "m17",
+   "start": 44.74,
+   "end": 47.89,
+   "line": "e ajuda a controlar funções importantes do organismo.",
+   "scene": "Impulsos chegam ao coração, pulmões, estômago, intestinos",
+   "bars": "none",
+   "in": {
+    "type": "zoom",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/neural.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "heartbeat",
+     "gain": -12,
+     "bpm": 66
+    },
+    {
+     "at": 1.2,
+     "name": "blip",
+     "gain": -20
+    },
+    {
+     "at": 1.8,
+     "name": "blip",
+     "gain": -20,
+     "pitch": 1.2
+    },
+    {
+     "at": 2.2,
+     "name": "blip",
+     "gain": -20,
+     "pitch": 1.4
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "m18",
+   "start": 47.89,
+   "end": 51.95,
+   "line": "E a Bíblia nos ensina que nosso corpo é templo do Espírito Santo.",
+   "scene": "Pessoa em oração na luz da janela: TEMPLO",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -18
+    },
+    {
+     "at": 2.1,
+     "name": "sfx/glory.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -22
+   }
+  },
+  {
+   "id": "m19",
+   "start": 51.95,
+   "end": 54.41,
+   "line": "Jesus ressuscitou ao terceiro dia,",
+   "scene": "A pedra rola, a luz sai do túmulo: 3º DIA",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/stone_roll.wav",
+     "gain": -6
+    },
+    {
+     "at": 0.4,
+     "name": "riser",
+     "gain": -16,
+     "dur": 1.4
+    },
+    {
+     "at": 1.3,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "m20",
+   "start": 54.41,
+   "end": 57.04,
+   "line": "mostrando que a morte não tem a palavra final.",
+   "scene": "Jesus ressuscitado diante do túmulo aberto, na luz",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/glory.wav",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m21",
+   "start": 57.04,
+   "end": 59.69,
+   "line": "Talvez esses números sejam coincidências,",
+   "scene": "Os números 33, 12 e 3 flutuam no cosmos",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "sfx/tick_glass.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.8,
+     "name": "sfx/tick_glass.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.3,
+     "name": "sfx/tick_glass.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "m22",
+   "start": 59.69,
+   "end": 62.41,
+   "line": "mas existe algo que não podemos ignorar.",
+   "scene": "As estrelas formam o contorno de um corpo humano",
+   "bars": "none",
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -16
+    },
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -20,
+     "dur": 2.4
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "m23",
+   "start": 62.41,
+   "end": 65.37,
+   "line": "A beleza e a complexidade da criação.",
+   "scene": "Todos os sistemas do corpo acesos juntos",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -14,
+     "pitch": 0.6
+    },
+    {
+     "at": 0.1,
+     "name": "sfx/glory.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_lab.wav",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m24",
+   "start": 65.37,
+   "end": 67.67,
+   "line": "Você não foi criado sem propósito.",
+   "scene": "Pessoa no monte ao amanhecer: PROPÓSITO",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 1.3,
+     "name": "impact",
+     "gain": -16,
+     "pitch": 0.7
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "m25",
+   "start": 67.67,
+   "end": 71.11,
+   "line": "E a maior mensagem não está escondida nos números do seu corpo,",
+   "scene": "Os números se desfazem em luz",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "freeze",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "m26",
+   "start": 71.11,
+   "end": 75.37,
+   "line": "mas revelada no amor daquele que entregou a própria vida por você,",
+   "scene": "A cruz no monte ao amanhecer",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/glory.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -20,
+     "dur": 4.0
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m27",
+   "start": 75.37,
+   "end": 80.9,
+   "line": "Jesus Cristo.",
+   "scene": "Jesus no monte iluminado, braços abertos: JESUS CRISTO",
+   "bars": "none",
+   "in": {
+    "type": "flash",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.45
+    },
+    {
+     "at": 0.05,
+     "name": "sfx/glory.wav",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  }
+ ]
+}

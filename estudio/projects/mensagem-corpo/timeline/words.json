@@ -1,0 +1,980 @@
+{
+ "source": "whisper:small",
+ "words": [
+  {
+   "word": "Existem",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": "33",
+   "start": 0.44,
+   "end": 1.06
+  },
+  {
+   "word": "vértebras",
+   "start": 1.06,
+   "end": 1.92
+  },
+  {
+   "word": "na",
+   "start": 1.92,
+   "end": 2.12
+  },
+  {
+   "word": "sua",
+   "start": 2.12,
+   "end": 2.3
+  },
+  {
+   "word": "coluna,",
+   "start": 2.3,
+   "end": 2.72
+  },
+  {
+   "word": "e",
+   "start": 3.14,
+   "end": 3.26
+  },
+  {
+   "word": "Jesus",
+   "start": 3.26,
+   "end": 3.5
+  },
+  {
+   "word": "viveu",
+   "start": 3.5,
+   "end": 3.94
+  },
+  {
+   "word": "aproximadamente",
+   "start": 3.94,
+   "end": 4.66
+  },
+  {
+   "word": "33",
+   "start": 4.66,
+   "end": 5.42
+  },
+  {
+   "word": "anos.",
+   "start": 5.42,
+   "end": 6.0
+  },
+  {
+   "word": "Será",
+   "start": 6.48,
+   "end": 6.7
+  },
+  {
+   "word": "que",
+   "start": 6.7,
+   "end": 6.86
+  },
+  {
+   "word": "existe",
+   "start": 6.86,
+   "end": 7.12
+  },
+  {
+   "word": "uma",
+   "start": 7.12,
+   "end": 7.3
+  },
+  {
+   "word": "mensagem",
+   "start": 7.3,
+   "end": 7.76
+  },
+  {
+   "word": "espiritual",
+   "start": 7.76,
+   "end": 8.34
+  },
+  {
+   "word": "escondida",
+   "start": 8.34,
+   "end": 9.06
+  },
+  {
+   "word": "nesse",
+   "start": 9.06,
+   "end": 9.3
+  },
+  {
+   "word": "número?",
+   "start": 9.3,
+   "end": 9.6
+  },
+  {
+   "word": "Pode",
+   "start": 10.0,
+   "end": 10.24
+  },
+  {
+   "word": "parecer",
+   "start": 10.24,
+   "end": 10.6
+  },
+  {
+   "word": "coincidência,",
+   "start": 10.6,
+   "end": 11.42
+  },
+  {
+   "word": "mas",
+   "start": 11.7,
+   "end": 11.86
+  },
+  {
+   "word": "seu",
+   "start": 11.86,
+   "end": 12.02
+  },
+  {
+   "word": "corpo",
+   "start": 12.02,
+   "end": 12.38
+  },
+  {
+   "word": "guarda",
+   "start": 12.38,
+   "end": 12.84
+  },
+  {
+   "word": "detalhes",
+   "start": 12.84,
+   "end": 13.32
+  },
+  {
+   "word": "impressionantes.",
+   "start": 13.32,
+   "end": 14.4
+  },
+  {
+   "word": "Você",
+   "start": 14.94,
+   "end": 15.12
+  },
+  {
+   "word": "possui",
+   "start": 15.12,
+   "end": 15.54
+  },
+  {
+   "word": "12",
+   "start": 15.54,
+   "end": 16.0
+  },
+  {
+   "word": "pares",
+   "start": 16.0,
+   "end": 16.5
+  },
+  {
+   "word": "de",
+   "start": 16.5,
+   "end": 16.62
+  },
+  {
+   "word": "costelas,",
+   "start": 16.62,
+   "end": 17.1
+  },
+  {
+   "word": "e",
+   "start": 17.5,
+   "end": 17.66
+  },
+  {
+   "word": "o",
+   "start": 17.66,
+   "end": 17.72
+  },
+  {
+   "word": "número",
+   "start": 17.72,
+   "end": 17.92
+  },
+  {
+   "word": "12",
+   "start": 17.92,
+   "end": 18.28
+  },
+  {
+   "word": "aparece",
+   "start": 18.28,
+   "end": 18.58
+  },
+  {
+   "word": "diversas",
+   "start": 18.58,
+   "end": 19.44
+  },
+  {
+   "word": "vezes",
+   "start": 19.44,
+   "end": 19.72
+  },
+  {
+   "word": "na",
+   "start": 19.72,
+   "end": 19.98
+  },
+  {
+   "word": "Bíblia,",
+   "start": 19.98,
+   "end": 20.36
+  },
+  {
+   "word": "nos",
+   "start": 20.62,
+   "end": 20.74
+  },
+  {
+   "word": "apóstolos,",
+   "start": 20.74,
+   "end": 21.52
+  },
+  {
+   "word": "nas",
+   "start": 21.7,
+   "end": 21.86
+  },
+  {
+   "word": "tribos",
+   "start": 21.86,
+   "end": 22.22
+  },
+  {
+   "word": "de",
+   "start": 22.22,
+   "end": 22.34
+  },
+  {
+   "word": "Israel",
+   "start": 22.34,
+   "end": 22.66
+  },
+  {
+   "word": "e",
+   "start": 22.66,
+   "end": 23.16
+  },
+  {
+   "word": "nas",
+   "start": 23.16,
+   "end": 23.32
+  },
+  {
+   "word": "portas",
+   "start": 23.32,
+   "end": 23.82
+  },
+  {
+   "word": "da",
+   "start": 23.82,
+   "end": 23.98
+  },
+  {
+   "word": "Nova",
+   "start": 23.98,
+   "end": 24.26
+  },
+  {
+   "word": "Jerusalém.",
+   "start": 24.26,
+   "end": 24.92
+  },
+  {
+   "word": "Mas",
+   "start": 25.24,
+   "end": 25.42
+  },
+  {
+   "word": "não",
+   "start": 25.42,
+   "end": 25.56
+  },
+  {
+   "word": "para",
+   "start": 25.56,
+   "end": 25.8
+  },
+  {
+   "word": "por",
+   "start": 25.8,
+   "end": 25.98
+  },
+  {
+   "word": "aí!",
+   "start": 25.98,
+   "end": 26.18
+  },
+  {
+   "word": "Seu",
+   "start": 26.56,
+   "end": 26.76
+  },
+  {
+   "word": "coração",
+   "start": 26.76,
+   "end": 27.06
+  },
+  {
+   "word": "bate",
+   "start": 27.06,
+   "end": 27.56
+  },
+  {
+   "word": "sem",
+   "start": 27.56,
+   "end": 27.98
+  },
+  {
+   "word": "que",
+   "start": 27.98,
+   "end": 28.12
+  },
+  {
+   "word": "você",
+   "start": 28.12,
+   "end": 28.34
+  },
+  {
+   "word": "precise",
+   "start": 28.34,
+   "end": 28.74
+  },
+  {
+   "word": "ordenar.",
+   "start": 28.74,
+   "end": 29.32
+  },
+  {
+   "word": "Seu",
+   "start": 29.32,
+   "end": 29.86
+  },
+  {
+   "word": "cérebro",
+   "start": 29.86,
+   "end": 30.32
+  },
+  {
+   "word": "continua",
+   "start": 30.32,
+   "end": 30.8
+  },
+  {
+   "word": "trabalhando",
+   "start": 30.8,
+   "end": 31.42
+  },
+  {
+   "word": "enquanto",
+   "start": 31.42,
+   "end": 31.72
+  },
+  {
+   "word": "você",
+   "start": 31.72,
+   "end": 32.08
+  },
+  {
+   "word": "dorme,",
+   "start": 32.08,
+   "end": 32.72
+  },
+  {
+   "word": "e",
+   "start": 32.8,
+   "end": 32.88
+  },
+  {
+   "word": "até",
+   "start": 32.88,
+   "end": 33.06
+  },
+  {
+   "word": "suas",
+   "start": 33.06,
+   "end": 33.26
+  },
+  {
+   "word": "lágrimas",
+   "start": 33.26,
+   "end": 33.92
+  },
+  {
+   "word": "mudam",
+   "start": 33.92,
+   "end": 34.34
+  },
+  {
+   "word": "de",
+   "start": 34.34,
+   "end": 34.46
+  },
+  {
+   "word": "composição",
+   "start": 34.46,
+   "end": 35.12
+  },
+  {
+   "word": "dependendo",
+   "start": 35.12,
+   "end": 35.74
+  },
+  {
+   "word": "das",
+   "start": 35.74,
+   "end": 35.96
+  },
+  {
+   "word": "emoções",
+   "start": 35.96,
+   "end": 36.4
+  },
+  {
+   "word": "que",
+   "start": 36.4,
+   "end": 36.6
+  },
+  {
+   "word": "sente.",
+   "start": 36.6,
+   "end": 36.9
+  },
+  {
+   "word": "Seu",
+   "start": 37.28,
+   "end": 37.56
+  },
+  {
+   "word": "corpo",
+   "start": 37.56,
+   "end": 37.9
+  },
+  {
+   "word": "é",
+   "start": 37.9,
+   "end": 38.22
+  },
+  {
+   "word": "uma",
+   "start": 38.22,
+   "end": 38.36
+  },
+  {
+   "word": "verdadeira",
+   "start": 38.36,
+   "end": 39.24
+  },
+  {
+   "word": "obra",
+   "start": 39.24,
+   "end": 39.56
+  },
+  {
+   "word": "da",
+   "start": 39.56,
+   "end": 39.74
+  },
+  {
+   "word": "criação.",
+   "start": 39.74,
+   "end": 40.3
+  },
+  {
+   "word": "Existe",
+   "start": 40.56,
+   "end": 40.94
+  },
+  {
+   "word": "também",
+   "start": 40.94,
+   "end": 41.3
+  },
+  {
+   "word": "o",
+   "start": 41.3,
+   "end": 41.44
+  },
+  {
+   "word": "nervo",
+   "start": 41.44,
+   "end": 41.76
+  },
+  {
+   "word": "vago,",
+   "start": 41.76,
+   "end": 42.2
+  },
+  {
+   "word": "que",
+   "start": 42.46,
+   "end": 42.54
+  },
+  {
+   "word": "conecta",
+   "start": 42.54,
+   "end": 42.98
+  },
+  {
+   "word": "o",
+   "start": 42.98,
+   "end": 43.1
+  },
+  {
+   "word": "cérebro",
+   "start": 43.1,
+   "end": 43.54
+  },
+  {
+   "word": "a",
+   "start": 43.54,
+   "end": 43.66
+  },
+  {
+   "word": "diversos",
+   "start": 43.66,
+   "end": 44.22
+  },
+  {
+   "word": "órgãos",
+   "start": 44.22,
+   "end": 44.72
+  },
+  {
+   "word": "e",
+   "start": 44.72,
+   "end": 45.12
+  },
+  {
+   "word": "ajuda",
+   "start": 45.12,
+   "end": 45.32
+  },
+  {
+   "word": "a",
+   "start": 45.32,
+   "end": 45.52
+  },
+  {
+   "word": "controlar",
+   "start": 45.52,
+   "end": 45.84
+  },
+  {
+   "word": "funções",
+   "start": 45.84,
+   "end": 46.3
+  },
+  {
+   "word": "importantes",
+   "start": 46.3,
+   "end": 46.98
+  },
+  {
+   "word": "do",
+   "start": 46.98,
+   "end": 47.24
+  },
+  {
+   "word": "organismo.",
+   "start": 47.24,
+   "end": 47.78
+  },
+  {
+   "word": "E",
+   "start": 48.04,
+   "end": 48.16
+  },
+  {
+   "word": "a",
+   "start": 48.16,
+   "end": 48.26
+  },
+  {
+   "word": "Bíblia",
+   "start": 48.26,
+   "end": 48.56
+  },
+  {
+   "word": "nos",
+   "start": 48.56,
+   "end": 48.7
+  },
+  {
+   "word": "ensina",
+   "start": 48.7,
+   "end": 49.14
+  },
+  {
+   "word": "que",
+   "start": 49.14,
+   "end": 49.3
+  },
+  {
+   "word": "nosso",
+   "start": 49.3,
+   "end": 49.48
+  },
+  {
+   "word": "corpo",
+   "start": 49.48,
+   "end": 49.96
+  },
+  {
+   "word": "é",
+   "start": 49.96,
+   "end": 50.24
+  },
+  {
+   "word": "templo",
+   "start": 50.24,
+   "end": 50.76
+  },
+  {
+   "word": "do",
+   "start": 50.76,
+   "end": 50.86
+  },
+  {
+   "word": "Espírito",
+   "start": 50.86,
+   "end": 51.28
+  },
+  {
+   "word": "Santo.",
+   "start": 51.28,
+   "end": 51.7
+  },
+  {
+   "word": "Jesus",
+   "start": 52.1,
+   "end": 52.48
+  },
+  {
+   "word": "ressuscitou",
+   "start": 52.48,
+   "end": 53.22
+  },
+  {
+   "word": "ao",
+   "start": 53.22,
+   "end": 53.4
+  },
+  {
+   "word": "terceiro",
+   "start": 53.4,
+   "end": 53.88
+  },
+  {
+   "word": "dia,",
+   "start": 53.88,
+   "end": 54.22
+  },
+  {
+   "word": "mostrando",
+   "start": 54.56,
+   "end": 54.94
+  },
+  {
+   "word": "que",
+   "start": 54.94,
+   "end": 55.12
+  },
+  {
+   "word": "a",
+   "start": 55.12,
+   "end": 55.2
+  },
+  {
+   "word": "morte",
+   "start": 55.2,
+   "end": 55.52
+  },
+  {
+   "word": "não",
+   "start": 55.52,
+   "end": 55.92
+  },
+  {
+   "word": "tem",
+   "start": 55.92,
+   "end": 56.24
+  },
+  {
+   "word": "a",
+   "start": 56.24,
+   "end": 56.36
+  },
+  {
+   "word": "palavra",
+   "start": 56.36,
+   "end": 56.7
+  },
+  {
+   "word": "final.",
+   "start": 56.7,
+   "end": 57.02
+  },
+  {
+   "word": "Talvez",
+   "start": 57.02,
+   "end": 57.72
+  },
+  {
+   "word": "esses",
+   "start": 57.72,
+   "end": 57.94
+  },
+  {
+   "word": "números",
+   "start": 57.94,
+   "end": 58.36
+  },
+  {
+   "word": "sejam",
+   "start": 58.36,
+   "end": 58.74
+  },
+  {
+   "word": "coincidências,",
+   "start": 58.74,
+   "end": 59.48
+  },
+  {
+   "word": "mas",
+   "start": 59.84,
+   "end": 59.96
+  },
+  {
+   "word": "existe",
+   "start": 59.96,
+   "end": 60.28
+  },
+  {
+   "word": "algo",
+   "start": 60.28,
+   "end": 60.66
+  },
+  {
+   "word": "que",
+   "start": 60.66,
+   "end": 60.84
+  },
+  {
+   "word": "não",
+   "start": 60.84,
+   "end": 61.12
+  },
+  {
+   "word": "podemos",
+   "start": 61.12,
+   "end": 61.58
+  },
+  {
+   "word": "ignorar.",
+   "start": 61.58,
+   "end": 62.34
+  },
+  {
+   "word": "A",
+   "start": 62.56,
+   "end": 62.62
+  },
+  {
+   "word": "beleza",
+   "start": 62.62,
+   "end": 63.02
+  },
+  {
+   "word": "e",
+   "start": 63.02,
+   "end": 63.5
+  },
+  {
+   "word": "a",
+   "start": 63.5,
+   "end": 63.56
+  },
+  {
+   "word": "complexidade",
+   "start": 63.56,
+   "end": 64.5
+  },
+  {
+   "word": "da",
+   "start": 64.5,
+   "end": 64.7
+  },
+  {
+   "word": "criação.",
+   "start": 64.7,
+   "end": 65.28
+  },
+  {
+   "word": "Você",
+   "start": 65.52,
+   "end": 65.78
+  },
+  {
+   "word": "não",
+   "start": 65.78,
+   "end": 66.08
+  },
+  {
+   "word": "foi",
+   "start": 66.08,
+   "end": 66.3
+  },
+  {
+   "word": "criado",
+   "start": 66.3,
+   "end": 66.74
+  },
+  {
+   "word": "sem",
+   "start": 66.74,
+   "end": 66.9
+  },
+  {
+   "word": "propósito.",
+   "start": 66.9,
+   "end": 67.6
+  },
+  {
+   "word": "E",
+   "start": 67.82,
+   "end": 67.92
+  },
+  {
+   "word": "a",
+   "start": 67.92,
+   "end": 67.98
+  },
+  {
+   "word": "maior",
+   "start": 67.98,
+   "end": 68.18
+  },
+  {
+   "word": "mensagem",
+   "start": 68.18,
+   "end": 68.82
+  },
+  {
+   "word": "não",
+   "start": 68.82,
+   "end": 69.04
+  },
+  {
+   "word": "está",
+   "start": 69.04,
+   "end": 69.26
+  },
+  {
+   "word": "escondida",
+   "start": 69.26,
+   "end": 69.82
+  },
+  {
+   "word": "nos",
+   "start": 69.82,
+   "end": 69.96
+  },
+  {
+   "word": "números",
+   "start": 69.96,
+   "end": 70.3
+  },
+  {
+   "word": "do",
+   "start": 70.3,
+   "end": 70.46
+  },
+  {
+   "word": "seu",
+   "start": 70.46,
+   "end": 70.62
+  },
+  {
+   "word": "corpo,",
+   "start": 70.62,
+   "end": 71.04
+  },
+  {
+   "word": "mas",
+   "start": 71.26,
+   "end": 71.38
+  },
+  {
+   "word": "revelada",
+   "start": 71.38,
+   "end": 72.0
+  },
+  {
+   "word": "no",
+   "start": 72.0,
+   "end": 72.14
+  },
+  {
+   "word": "amor",
+   "start": 72.14,
+   "end": 72.5
+  },
+  {
+   "word": "daquele",
+   "start": 72.5,
+   "end": 73.02
+  },
+  {
+   "word": "que",
+   "start": 73.02,
+   "end": 73.2
+  },
+  {
+   "word": "entregou",
+   "start": 73.2,
+   "end": 73.64
+  },
+  {
+   "word": "a",
+   "start": 73.64,
+   "end": 73.74
+  },
+  {
+   "word": "própria",
+   "start": 73.74,
+   "end": 74.12
+  },
+  {
+   "word": "vida",
+   "start": 74.12,
+   "end": 74.58
+  },
+  {
+   "word": "por",
+   "start": 74.58,
+   "end": 74.8
+  },
+  {
+   "word": "você,",
+   "start": 74.8,
+   "end": 75.2
+  },
+  {
+   "word": "Jesus",
+   "start": 75.52,
+   "end": 75.9
+  },
+  {
+   "word": "Cristo.",
+   "start": 75.9,
+   "end": 76.3
+  }
+ ]
+}

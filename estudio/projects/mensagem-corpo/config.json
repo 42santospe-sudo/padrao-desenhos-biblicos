@@ -1,0 +1,24 @@
+{
+ "title": "Deus deixou uma mensagem no seu corpo",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "dore",
+ "voiceover": "input/voiceover_pad.mp3",
+ "script": "input/script.txt",
+ "duration": 80.9,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 1.0,
+ "fadeOut": 2.5,
+ "music": {
+  "enabled": true,
+  "gainDb": -13,
+  "file": "input/trilha.mp3"
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -3
+ },
+ "loudness": -14
+}
