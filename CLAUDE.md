@@ -49,6 +49,7 @@ O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` as
   colina ao amanhecer, Nova Jerusalém com 12 portas, tendas das tribos. Trilha do usuário em `config.music.file`
   (cortada no tamanho do vídeo). Sons próprios: `python3 tools-extra/sons_corpo.py <pasta>` (ambiente de laboratório,
   varredura, clique de vidro, crepitar neural, gota, pedra rolando, acorde de glória).
+  Capa de Reels (1080×1920) em `projects/mensagem-corpo-capa` (projeto de 1 cena: `node render.mjs --project ... --stills 1`).
 
 ## Som próprio (sem arquivos de terceiros)
 - `python3 tools-extra/sons_palacio.py estudio estudio/projects/<slug>/sfx` sintetiza: água (jarro, mãos, gotas), passos em
