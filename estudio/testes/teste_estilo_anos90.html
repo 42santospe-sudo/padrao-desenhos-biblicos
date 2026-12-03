@@ -1,0 +1,191 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}svg{display:block}</style></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+  <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f6c67a"/>
+    <stop offset="0.45" stop-color="#f7dca6"/>
+    <stop offset="1" stop-color="#f3e7c6"/>
+  </linearGradient>
+  <linearGradient id="chao" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#6b5a4a"/>
+    <stop offset="1" stop-color="#4a3d33"/>
+  </linearGradient>
+  <g id="palmeira">
+    <path d="M0 0 C 6 -120, -4 -260, 8 -400" stroke="currentColor" stroke-width="14" fill="none"/>
+    <g transform="translate(8 -400)" fill="currentColor">
+      <path d="M0 0 C -40 -30,-110 -20,-150 30 C -100 0,-50 0,0 10Z"/>
+      <path d="M0 0 C 40 -30,110 -20,150 30 C 100 0,50 0,0 10Z"/>
+      <path d="M0 0 C -30 -50,-90 -80,-130 -60 C -80 -50,-40 -30,0 5Z"/>
+      <path d="M0 0 C 30 -50,90 -80,130 -60 C 80 -50,40 -30,0 5Z"/>
+      <path d="M0 0 C -20 20,-60 70,-60 110 C -40 70,-15 35,4 8Z"/>
+      <path d="M0 0 C 20 20,60 70,60 110 C 40 70,15 35,-4 8Z"/>
+    </g>
+  </g>
+</defs>
+
+<!-- céu -->
+<rect width="1080" height="1920" fill="url(#ceu)"/>
+<circle cx="760" cy="760" r="120" fill="#fbe9bf" opacity=".9"/>
+
+<!-- cidade ao fundo (silhueta) -->
+<g fill="#b9b39a" opacity=".85">
+  <rect x="0" y="830" width="120" height="400"/>
+  <rect x="110" y="760" width="90" height="470"/>
+  <rect x="610" y="700" width="110" height="530"/>
+  <rect x="710" y="800" width="80" height="430"/>
+  <rect x="880" y="740" width="140" height="490"/>
+  <rect x="1010" y="860" width="70" height="370"/>
+</g>
+<g color="#a39d84" opacity=".9">
+  <use href="#palmeira" transform="translate(250 1150) scale(1.1)"/>
+  <use href="#palmeira" transform="translate(820 1120) scale(1.3)"/>
+  <use href="#palmeira" transform="translate(960 1160) scale(0.9)"/>
+</g>
+<!-- poste e fios -->
+<g stroke="#7d775f" fill="none">
+  <path d="M900 1240 L 905 600" stroke-width="12"/>
+  <path d="M850 640 L 960 640 M 860 680 L 950 680" stroke-width="8"/>
+  <path d="M0 610 Q 450 720 905 640" stroke-width="3"/>
+  <path d="M0 650 Q 450 760 905 680" stroke-width="3"/>
+  <path d="M905 640 Q 1000 660 1080 650" stroke-width="3"/>
+</g>
+
+<!-- calçada e rua -->
+<rect y="1225" width="1080" height="60" fill="#c9b493"/>
+<rect y="1280" width="1080" height="14" fill="#9b876b"/>
+<rect y="1294" width="1080" height="626" fill="url(#chao)"/>
+
+<!-- muro com pichação -->
+<g stroke="#111" stroke-width="7" stroke-linejoin="round">
+  <path d="M-10 900 L 330 960 L 330 1290 L -10 1290 Z" fill="#d9c9a3"/>
+  <path d="M-10 900 L 330 960 L 330 985 L -10 930 Z" fill="#b8a57d"/>
+  <path d="M250 975 L 330 985 L 330 1290 L 250 1290 Z" fill="#bfae86" stroke="none"/>
+</g>
+<g font-family="DejaVu Sans" font-weight="bold" fill="#1e1e1e" transform="rotate(8 150 1050)">
+  <text x="20" y="1070" font-size="78" letter-spacing="-4" style="font-style:italic">VASCO</text>
+</g>
+<g transform="translate(140 1185) rotate(8)" fill="#c8272d" stroke="#5a1012" stroke-width="3">
+  <path d="M-12 -12 L -30 -48 L 30 -48 L 12 -12 L 48 -30 L 48 30 L 12 12 L 30 48 L -30 48 L -12 12 L -48 30 L -48 -30 Z"/>
+</g>
+
+<!-- carro rebaixado ao fundo (direita) -->
+<g stroke="#111" stroke-width="7" stroke-linejoin="round" transform="translate(700 1110)">
+  <path d="M0 110 L 0 70 Q 10 40 60 36 L 120 30 L 160 -10 Q 175 -22 230 -22 L 330 -22 Q 360 -20 380 20 L 400 36 L 470 40 L 470 120 L 0 120 Z" fill="#2f8a86"/>
+  <path d="M175 -8 L 225 -8 L 225 32 L 140 34 Z" fill="#e9e2c7"/>
+  <path d="M240 -8 L 330 -8 Q 350 -6 362 30 L 240 32 Z" fill="#e9e2c7"/>
+  <path d="M0 95 L 470 95 L 470 120 L 0 120 Z" fill="#1f5f5c"/>
+  <path d="M0 70 L 470 52" fill="none" stroke="#bfe0d8" stroke-width="5"/>
+  <circle cx="95" cy="125" r="42" fill="#222"/><circle cx="95" cy="125" r="24" fill="#d8b44a"/>
+  <circle cx="380" cy="125" r="42" fill="#222"/><circle cx="380" cy="125" r="24" fill="#d8b44a"/>
+</g>
+
+<!-- sombra longa do personagem -->
+<path d="M430 1700 L 650 1700 L 1080 1920 L 700 1920 Z" fill="#2c231d" opacity=".55"/>
+<path d="M610 1702 L 860 1700 L 1080 1830 L 1080 1920 Z" fill="#2c231d" opacity=".25"/>
+
+<!-- ===== PERSONAGEM ===== -->
+<g stroke="#111" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+
+  <!-- pernas -->
+  <path d="M425 1290 L 420 1480 Q 420 1560 435 1660 L 500 1660 Q 505 1560 500 1480 L 520 1300 Z" fill="#b8754c"/>
+  <path d="M470 1300 L 455 1480 Q 455 1560 465 1660 L 500 1660 Q 505 1560 500 1480 L 520 1300 Z" fill="#8f5536" stroke="none"/>
+  <path d="M560 1300 L 580 1480 Q 575 1560 582 1660 L 642 1660 Q 652 1560 648 1480 L 655 1290 Z" fill="#b8754c"/>
+  <path d="M610 1300 L 620 1480 Q 615 1560 615 1660 L 642 1660 Q 660 1560 660 1480 L 655 1290 Z" fill="#8f5536" stroke="none"/>
+  <path d="M445 1460 Q 465 1450 490 1462 M 585 1462 Q 610 1450 640 1460" fill="none" stroke-width="5"/>
+
+  <!-- chinelos -->
+  <path d="M405 1655 Q 405 1700 430 1705 L 515 1705 Q 535 1700 530 1660 Z" fill="#f1f0ea"/>
+  <path d="M420 1650 Q 470 1625 520 1650 L 520 1675 L 420 1675 Z" fill="#ffffff"/>
+  <path d="M565 1660 Q 560 1700 580 1705 L 665 1705 Q 690 1700 685 1655 Z" fill="#f1f0ea"/>
+  <path d="M570 1650 Q 620 1625 672 1650 L 672 1675 L 570 1675 Z" fill="#ffffff"/>
+
+  <!-- bermuda branca -->
+  <path d="M405 1080 L 675 1080 L 690 1320 L 555 1325 L 540 1190 L 525 1325 L 390 1320 Z" fill="#f4f2ec"/>
+  <path d="M600 1090 L 675 1080 L 690 1320 L 610 1323 Z" fill="#cdcac0" stroke="none"/>
+  <path d="M540 1100 L 540 1190" fill="none" stroke-width="5"/>
+  <path d="M520 1100 L 515 1150 M 560 1100 L 568 1150" fill="none" stroke-width="4"/>
+
+  <!-- camisa preta -->
+  <path d="M400 760 Q 540 720 680 760 L 760 820 L 800 960 L 720 990 L 700 920 L 690 1110 Q 540 1135 395 1110 L 385 920 L 360 990 L 285 960 L 325 820 Z" fill="#26262b"/>
+  <!-- sombra da camisa -->
+  <path d="M600 760 Q 650 765 680 760 L 760 820 L 800 960 L 720 990 L 700 920 L 690 1110 Q 640 1120 600 1124 Z" fill="#141417" stroke="none"/>
+  <!-- faixa branca diagonal -->
+  <path d="M640 750 L 705 790 L 450 1120 L 380 1112 L 384 1040 Z" fill="#f2efe6"/>
+  <path d="M672 765 L 705 790 L 450 1120 L 418 1117 Z" fill="#c9c4b6" stroke="none"/>
+  <!-- gola V -->
+  <path d="M470 745 L 540 820 L 610 745" fill="none" stroke="#f2efe6" stroke-width="18"/>
+  <path d="M470 745 L 540 820 L 610 745" fill="none" stroke-width="5"/>
+  <!-- cruz no peito -->
+  <g transform="translate(615 905) rotate(-38)" fill="#c8272d" stroke="#111" stroke-width="3">
+    <path d="M-7 -7 L -17 -28 L 17 -28 L 7 -7 L 28 -17 L 28 17 L 7 7 L 17 28 L -17 28 L -7 7 L -28 17 L -28 -17 Z"/>
+  </g>
+  <!-- barras das mangas -->
+  <path d="M290 950 L 360 978 M 795 950 L 724 978" fill="none" stroke="#f2efe6" stroke-width="10"/>
+
+  <!-- braço esquerdo (mão no bolso) -->
+  <path d="M300 965 Q 330 1060 380 1150 L 420 1140 Q 390 1060 362 985 Z" fill="#b8754c"/>
+  <path d="M340 975 Q 365 1060 405 1145 L 420 1140 Q 390 1060 362 985 Z" fill="#8f5536" stroke="none"/>
+  <path d="M378 1150 L 425 1138 L 430 1175 L 395 1185 Z" fill="#b8754c"/>
+  <!-- relógio dourado -->
+  <path d="M368 1118 L 414 1104 L 422 1130 L 376 1144 Z" fill="#e2b33a"/>
+
+  <!-- braço direito (hang loose na frente do peito) -->
+  <path d="M780 965 Q 800 1060 760 1080 Q 690 1100 640 1060 L 655 1020 Q 700 1040 735 1025 Q 740 990 720 975 Z" fill="#b8754c"/>
+  <path d="M760 975 Q 790 1050 760 1080 Q 720 1095 700 1088 Q 745 1050 740 975 Z" fill="#8f5536" stroke="none"/>
+  <!-- mão: punho com polegar e mindinho -->
+  <path d="M590 1005 Q 585 1060 610 1075 L 660 1075 Q 680 1050 672 1010 Q 640 995 590 1005 Z" fill="#c9845a"/>
+  <path d="M600 1010 Q 630 1020 668 1015 M 598 1030 Q 630 1040 670 1035 M 600 1050 Q 630 1058 668 1055" fill="none" stroke-width="4"/>
+  <!-- polegar para cima -->
+  <path d="M660 1012 Q 668 960 690 945 Q 705 945 700 965 L 682 1020 Z" fill="#c9845a"/>
+  <!-- mindinho para o lado -->
+  <path d="M598 1052 Q 560 1060 530 1062 Q 518 1070 532 1080 Q 570 1080 608 1072 Z" fill="#c9845a"/>
+
+  <!-- pescoço -->
+  <path d="M490 650 L 490 740 Q 540 770 590 740 L 590 650 Z" fill="#a8683f"/>
+  <path d="M490 700 Q 540 735 590 700 L 590 740 Q 540 770 490 740 Z" fill="#7e4a2c" stroke="none"/>
+
+  <!-- orelhas -->
+  <path d="M440 560 Q 415 555 418 590 Q 425 625 452 625 Z" fill="#b8754c"/>
+  <path d="M640 560 Q 665 555 662 590 Q 655 625 628 625 Z" fill="#9a5f3c"/>
+
+  <!-- cabeça -->
+  <path d="M445 520 Q 445 430 540 425 Q 635 430 635 520 L 632 610 Q 625 680 575 705 Q 540 718 505 705 Q 455 680 448 610 Z" fill="#c07c52"/>
+  <!-- sombra lado direito do rosto -->
+  <path d="M585 430 Q 635 445 635 520 L 632 610 Q 625 680 575 705 Q 560 710 545 712 Q 600 650 600 560 Q 600 480 585 430 Z" fill="#94583a" stroke="none"/>
+
+  <!-- cabelo curto com degradê -->
+  <path d="M442 535 Q 438 440 540 418 Q 642 440 638 535 Q 630 485 600 470 Q 540 455 480 470 Q 450 485 442 535 Z" fill="#1c1611"/>
+  <path d="M442 535 Q 440 500 452 478 L 460 540 Z M 638 535 Q 640 500 628 478 L 620 540 Z" fill="#5d4a3a" stroke="none"/>
+
+  <!-- sobrancelhas -->
+  <path d="M470 538 Q 495 522 525 532 L 523 545 Q 497 537 472 550 Z" fill="#1c1611" stroke-width="3"/>
+  <path d="M555 532 Q 585 522 612 538 L 610 550 Q 585 537 557 545 Z" fill="#1c1611" stroke-width="3"/>
+  <!-- olhos (olhando para a câmera) -->
+  <path d="M478 568 Q 498 556 520 568 Q 498 578 478 568 Z" fill="#f4efe2" stroke-width="4"/>
+  <path d="M560 568 Q 582 556 604 568 Q 582 578 560 568 Z" fill="#f4efe2" stroke-width="4"/>
+  <circle cx="500" cy="567" r="6" fill="#1a120c" stroke="none"/>
+  <circle cx="582" cy="567" r="6" fill="#1a120c" stroke="none"/>
+  <!-- nariz -->
+  <path d="M540 575 L 532 625 Q 545 635 560 625" fill="none" stroke-width="5"/>
+  <!-- bigode grosso -->
+  <path d="M495 655 Q 515 632 540 640 Q 565 632 590 655 Q 592 668 580 666 Q 560 652 540 656 Q 520 652 502 666 Q 490 668 495 655 Z" fill="#1c1611" stroke-width="4"/>
+  <!-- sorriso com aparelho -->
+  <path d="M510 670 Q 540 690 572 670 Q 560 688 540 690 Q 520 688 510 670 Z" fill="#f4efe2" stroke-width="4"/>
+  <path d="M515 675 L 567 675" stroke="#9aa3a8" stroke-width="3" fill="none"/>
+  <!-- cavanhaque -->
+  <path d="M525 698 Q 540 715 555 698 L 552 712 Q 540 722 528 712 Z" fill="#1c1611" stroke-width="3"/>
+</g>
+
+<!-- título original -->
+<g font-family="DejaVu Sans" font-weight="bold" text-anchor="end">
+  <text x="1040" y="150" font-size="96" fill="#fff" stroke="#000" stroke-width="16" paint-order="stroke" letter-spacing="-3">BIGODE</text>
+  <text x="1040" y="240" font-size="96" fill="#fff" stroke="#000" stroke-width="16" paint-order="stroke" letter-spacing="-3">DA COLINA</text>
+  <text x="1040" y="320" font-family="DejaVu Serif" font-size="54" fill="#f6c84a" stroke="#000" stroke-width="12" paint-order="stroke" font-style="italic">missão no morro</text>
+</g>
+
+<!-- leve granulado/vinheta -->
+
+</svg>
+</body></html>
