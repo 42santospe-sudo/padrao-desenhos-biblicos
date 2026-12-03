@@ -1,0 +1,24 @@
+{
+ "title": "Acordando em 1995",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "mundo90",
+ "voiceover": "input/voiceover_pad.mp3",
+ "script": "input/script.txt",
+ "duration": 82.1,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0.6,
+ "fadeOut": 1.6,
+ "music": {
+  "enabled": true,
+  "gainDb": -13,
+  "file": "audio/trilha_gfunk.wav"
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -3
+ },
+ "loudness": -14
+}

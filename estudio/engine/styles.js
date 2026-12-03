@@ -81,6 +81,13 @@ export const STYLES = {
       void: { sky: ['#06070c', '#0e1220'], rim: '#e8c27a', practical: '#e8c27a' },
     },
   },
+  mundo90: {
+    name: 'Mundo Aberto 90', desc: 'Jogo 3D de mundo aberto do início dos anos 2000: sol laranja de fim de tarde, névoa quente, sombras marrom-violeta, granulado leve.',
+    ink: '#1a120e', inkFar: '#4a3a30', feature: '#fff4e0', rimWidth: 4,
+    ui: { ...UI, card: 'rgba(20,16,12,.9)', cardLine: 'rgba(255,200,120,.3)', text: '#f4e0c0', sub: '#b09870', accent: '#ff8a2a', gold: '#ffc23a', blueprint: '#9ad0c0', bpBg: '#1a1410', good: '#8ad04a' },
+    grade: { contrast: 1.06, sat: 1.08, lift: [0.035, 0.022, 0.01], gamma: [1.04, 1.0, 0.94], gain: [1.06, 1.0, 0.88], vignette: 0.42, grain: 0.06, bloom: 0.5 },
+    moods: {},
+  },
   retro: {
     name: 'Retro Print', desc: 'Vintage poster look: faded teal and mustard, sepia-warm highlights, low saturation, flat contrast, heavy print grain.',
     ink: '#1c1612', inkFar: '#4a4036', feature: '#fbf2dc', rimWidth: 5.5,
