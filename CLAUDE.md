@@ -53,3 +53,8 @@ O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` as
 ## Novo vídeo
 Crie `estudio/projects/<slug>` com `tools/new_project.py`, reaproveite `projects/judas/scenes/cast.js` e
 `scenes/sets/sets.js` (personagens com manto, perfil de Judas, palavras de impacto, cenários) e escreva novas cenas.
+
+## Shorts "Missão Anos 90" (skill shorts-missao-anos-90)
+- Banco de ideias já criado em `shorts-anos-90/IDEIAS.md` (personagem sugerido: Zé Missão).
+- **Só mande listas de ideias se o usuário pedir.** Caso contrário, vá direto ao que ele pediu
+  (roteiro, títulos, bordões) usando as ideias salvas.
