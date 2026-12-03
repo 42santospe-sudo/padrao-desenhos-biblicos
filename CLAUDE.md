@@ -43,6 +43,14 @@ O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` as
   pretório romano, varanda com multidão (`mob` com punhos e tochas), palácio de Herodes, mãos/jarro/bacia/água.
   Narração com 2,6 s de silêncio acrescentado no fim (`input/voiceover_pad.mp3`) para a pergunta final "respirar".
 
+- `projects/jesus-inferno` — O que Jesus foi fazer no inferno? (16:9, 39 cenas, **sem nenhum texto na tela**, a pedido do usuário).
+  Peças em `scenes/kit.js`: `jesus()` (JESUS de cast.js + cabeça em silhueta com cabelo/barba e halo), `jesusProfile`,
+  portões do Hades (`gates`, com abertura e explosão de luz), caverna da mansão dos mortos (`cavern`), almas (`soul`/`souls`),
+  túmulo com pedra que rola (`tomb`), cruz vazia, escadaria que desce (`descent`), corte da terra (`strata`), códice/velas/mesa,
+  chaves (`keyRing`, `fist`), grades de pedra e correntes. Abertura 3D: portões monumentais na névoa.
+  Sons: `python3 tools-extra/sons_inferno.py estudio estudio/projects/<slug>/sfx` (caverna, drone, boom, pedra rolando,
+  portão, chaves, correntes caindo, páginas, pena, fogo).
+
 ## Som próprio (sem arquivos de terceiros)
 - `python3 tools-extra/sons_palacio.py estudio estudio/projects/<slug>/sfx` sintetiza: água (jarro, mãos, gotas), passos em
   pedra, passos de soldados, tecido, correntes, porta e ambientes em loop (palácio, Herodes/tochas, quarto à noite).

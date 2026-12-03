@@ -1,0 +1,985 @@
+{
+ "title": "O que Jesus foi fazer no inferno",
+ "duration": 93.571,
+ "shots": [
+  {
+   "id": "j01",
+   "start": 0.0,
+   "end": 2.33,
+   "line": "O que Jesus foi fazer no inferno?",
+   "scene": "3D: portões monumentais de pedra na névoa; silhueta de Jesus diante deles, luz celestial distante; aproximação lenta",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -10,
+     "pitch": 0.45
+    },
+    {
+     "at": 0.2,
+     "name": "sfx/boom_low.wav",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_drone.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "j02",
+   "start": 2.33,
+   "end": 4.11,
+   "line": "Entre a cruz e a ressurreição,",
+   "scene": "Cruz vazia no alto da colina ao entardecer, pano ao vento",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/wind_gust.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "j03",
+   "start": 4.11,
+   "end": 5.8,
+   "line": "Jesus passou três dias",
+   "scene": "Túmulo de pedra fechado; o céu passa de dia a noite três vezes",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/stone_seal.wav",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j04",
+   "start": 5.8,
+   "end": 7.83,
+   "line": "longe dos olhos dos discípulos.",
+   "scene": "Discípulos escondidos num quarto escuro, cabeças baixas, uma lamparina",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j05",
+   "start": 7.83,
+   "end": 9.7,
+   "line": "Mas existem passagens na Bíblia",
+   "scene": "Rolo das Escrituras se abrindo à luz de vela",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/scroll.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "j06",
+   "start": 9.7,
+   "end": 12.95,
+   "line": "que revelam algo surpreendente sobre onde Ele esteve.",
+   "scene": "A câmera desce do túmulo para dentro da terra: uma luz fraca lá embaixo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 3.0
+    },
+    {
+     "at": 2.4,
+     "name": "sfx/boom_low.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_drone.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "j07",
+   "start": 12.95,
+   "end": 14.52,
+   "line": "O Credo dos Apóstolos,",
+   "scene": "Manuscrito antigo aberto sobre mesa de madeira, velas",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/page.wav",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j08",
+   "start": 14.52,
+   "end": 15.93,
+   "line": "recitado há séculos,",
+   "scene": "Catacumba: fiéis encapuzados em oração à luz de lamparinas, fileiras de velas",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "murmur",
+     "gain": -30,
+     "dur": 2.5
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j09",
+   "start": 15.93,
+   "end": 19.01,
+   "line": "afirma que Jesus desceu à mansão dos mortos.",
+   "scene": "Jesus desce uma escadaria de pedra para a névoa da mansão dos mortos",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "sfx/steps_stone.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "j10",
+   "start": 19.01,
+   "end": 22.0,
+   "line": "Em algumas traduções antigas, aparece a expressão:",
+   "scene": "Close de páginas antigas virando, chama de vela",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/page.wav",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "j11",
+   "start": 22.0,
+   "end": 23.79,
+   "line": "desceu ao inferno.",
+   "scene": "Abismo escuro com brilho vermelho distante, câmera mergulha",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/boom_low.wav",
+     "gain": -8
+    },
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_drone.wav",
+    "gain": -16
+   }
+  },
+  {
+   "id": "j12",
+   "start": 23.79,
+   "end": 26.74,
+   "line": "Mas existe um detalhe que muita gente desconhece.",
+   "scene": "A câmera aproxima de uma linha do manuscrito que brilha em dourado",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "j13",
+   "start": 26.74,
+   "end": 31.48,
+   "line": "A palavra não se refere necessariamente ao inferno como lugar de castigo eterno.",
+   "scene": "Chamas vermelhas que esfriam e viram névoa azul-cinza",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/fire.wav",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "whoosh",
+     "gain": -20,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_drone.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "j14",
+   "start": 31.48,
+   "end": 34.22,
+   "line": "Ela está relacionada ao Hades, ou Sheol,",
+   "scene": "Reino subterrâneo imenso: cavernas de pedra, névoa, silhuetas ao longe",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/boom_low.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -16
+   }
+  },
+  {
+   "id": "j15",
+   "start": 34.22,
+   "end": 36.79,
+   "line": "entendido como a morada dos mortos.",
+   "scene": "Panorâmica lenta: almas sentadas e de pé, esperando em silêncio na penumbra",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -16
+   }
+  },
+  {
+   "id": "j16",
+   "start": 36.79,
+   "end": 40.45,
+   "line": "Em 1 Pedro, capítulo 3, versículos 18 a 20,",
+   "scene": "Carta antiga com selo de cera, à luz de lamparina",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/scroll.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -24
+   }
+  },
+  {
+   "id": "j17",
+   "start": 40.45,
+   "end": 42.79,
+   "line": "encontramos uma passagem intrigante:",
+   "scene": "Túnel da caverna: uma luz se aproxima ao longe",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2.0
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -16
+   }
+  },
+  {
+   "id": "j18",
+   "start": 42.79,
+   "end": 44.48,
+   "line": "Jesus foi e pregou",
+   "scene": "Jesus sobre uma rocha, mão erguida, luz suave; figuras humanas ao longe",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "j19",
+   "start": 44.48,
+   "end": 46.17,
+   "line": "aos espíritos em prisão.",
+   "scene": "Espíritos atrás de grades de pedra se voltam para a luz",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/chains.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "j20",
+   "start": 46.17,
+   "end": 49.28,
+   "line": "Já em Efésios, capítulo 4, Paulo fala sobre",
+   "scene": "Paulo escreve uma carta à luz da lamparina",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "sfx/quill.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j21",
+   "start": 49.28,
+   "end": 50.52,
+   "line": "a descida de Cristo às",
+   "scene": "Jesus desce por uma imensa passagem de pedra, luz celestial no caminho",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/steps_stone.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -22,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -16
+   }
+  },
+  {
+   "id": "j22",
+   "start": 50.52,
+   "end": 52.22,
+   "line": "regiões inferiores da Terra.",
+   "scene": "Corte da terra: camadas de rocha, a luz desce até o fundo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/rumble.wav",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_drone.wav",
+    "gain": -16
+   }
+  },
+  {
+   "id": "j23",
+   "start": 52.22,
+   "end": 54.52,
+   "line": "E em Apocalipse 1:18,",
+   "scene": "Jesus caminha na caverna, a luz dourada se intensifica",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 3.5
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "j24",
+   "start": 54.52,
+   "end": 56.09,
+   "line": "o próprio Jesus declara:",
+   "scene": "Perfil de Jesus em close, luz dourada no rosto",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j25",
+   "start": 56.09,
+   "end": 57.64,
+   "line": "Tenho as chaves da morte",
+   "scene": "Close: a mão de Jesus segura chaves antigas e imponentes; luz dourada",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/keys.wav",
+     "gain": -6
+    },
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.7
+    },
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j26",
+   "start": 57.64,
+   "end": 58.85,
+   "line": "e do inferno.",
+   "scene": "Os portões monumentais se abrem com uma explosão de luz",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/gate.wav",
+     "gain": -6
+    },
+    {
+     "at": 0.8,
+     "name": "sfx/boom_low.wav",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_drone.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "j27",
+   "start": 58.85,
+   "end": 60.41,
+   "line": "Mas o que isso significa?",
+   "scene": "Silhueta de Jesus no portão aberto; pausa de mistério",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "j28",
+   "start": 60.41,
+   "end": 65.06,
+   "line": "Uma interpretação cristã antiga ensina que Jesus desceu à mansão dos mortos",
+   "scene": "Jesus caminha entre a multidão na mansão dos mortos",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "murmur",
+     "gain": -28,
+     "dur": 3.0
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -18
+   }
+  },
+  {
+   "id": "j29",
+   "start": 65.06,
+   "end": 67.24,
+   "line": "para anunciar sua vitória sobre a morte",
+   "scene": "Jesus ergue o braço; uma luz celestial intensa surge ao fundo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 1.4
+    },
+    {
+     "at": 1.2,
+     "name": "impact",
+     "gain": -14,
+     "pitch": 0.8
+    },
+    {
+     "at": 1.3,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "j30",
+   "start": 67.24,
+   "end": 70.17,
+   "line": "e libertar os justos que aguardavam a salvação.",
+   "scene": "Correntes caem; os justos sobem em fila em direção à luz",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/chains_fall.wav",
+     "gain": -8
+    },
+    {
+     "at": 1.0,
+     "name": "shimmer",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "j31",
+   "start": 70.17,
+   "end": 74.47,
+   "line": "Outras tradições cristãs interpretam essas passagens de maneira diferente.",
+   "scene": "Mesa com vários rolos e códices à luz de velas; câmera desliza",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "sfx/page.wav",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_room.wav",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j32",
+   "start": 74.47,
+   "end": 76.69,
+   "line": "Mas a mensagem central permanece:",
+   "scene": "O túmulo fechado ao amanhecer; luz nas frestas da pedra",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -16,
+     "dur": 4.0
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j33",
+   "start": 76.69,
+   "end": 79.16,
+   "line": "a morte não conseguiu deter Jesus.",
+   "scene": "A pedra rola; raios de luz atravessam a entrada",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/stone_roll.wav",
+     "gain": -6
+    },
+    {
+     "at": 1.2,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j34",
+   "start": 79.16,
+   "end": 81.2,
+   "line": "Ele entrou no domínio da morte",
+   "scene": "Jesus caminha na escuridão da morte, sua luz abre caminho",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/boom_low.wav",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "sfx/amb_cavern.wav",
+    "gain": -20
+   }
+  },
+  {
+   "id": "j35",
+   "start": 81.2,
+   "end": 83.23,
+   "line": "e ressuscitou vitorioso.",
+   "scene": "Jesus ressuscitado sai do túmulo para uma paisagem majestosa",
+   "bars": "none",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8,
+     "pitch": 0.8
+    },
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "j36",
+   "start": 83.23,
+   "end": 85.77,
+   "line": "Jesus não foi derrotado pela morte.",
+   "scene": "Jesus ressuscitado na colina; sol nascendo",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "sfx/wind_gust.wav",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j37",
+   "start": 85.77,
+   "end": 89.05,
+   "line": "Ele venceu aquilo que parecia impossível vencer.",
+   "scene": "Mais perto: Jesus abre os braços, raios de sol atrás dele",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2.0
+    },
+    {
+     "at": 1.6,
+     "name": "impact",
+     "gain": -12,
+     "pitch": 0.9
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "id": "j38",
+   "start": 89.05,
+   "end": 90.81,
+   "line": "Você já conhecia essa passagem?",
+   "scene": "Grande plano: horizonte dourado, Jesus pequeno na colina",
+   "bars": "none",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "j39",
+   "start": 90.81,
+   "end": 93.57,
+   "line": "Comente e compartilhe essa mensagem com alguém!",
+   "scene": "Sol pleno no horizonte; a câmera sobe; final suave",
+   "bars": "none",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "shimmer",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 12.95,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 12.95,
+   "end": 31.48,
+   "mood": "mystery",
+   "intensity": 0.25
+  },
+  {
+   "start": 31.48,
+   "end": 52.22,
+   "mood": "dark",
+   "intensity": 0.35
+  },
+  {
+   "start": 52.22,
+   "end": 58.85,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 58.85,
+   "end": 74.47,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 74.47,
+   "end": 83.23,
+   "mood": "epic",
+   "intensity": 0.7
+  },
+  {
+   "start": 83.23,
+   "end": 93.571,
+   "mood": "triumph",
+   "intensity": 0.55
+  }
+ ]
+}

@@ -1,0 +1,1175 @@
+{
+ "source": "whisper:small+script",
+ "words": [
+  {
+   "word": "O",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "que",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "word": "Jesus",
+   "start": 0.34,
+   "end": 0.72
+  },
+  {
+   "word": "foi",
+   "start": 0.72,
+   "end": 1.04
+  },
+  {
+   "word": "fazer",
+   "start": 1.04,
+   "end": 1.44
+  },
+  {
+   "word": "no",
+   "start": 1.44,
+   "end": 1.64
+  },
+  {
+   "word": "inferno?",
+   "start": 1.64,
+   "end": 2.18
+  },
+  {
+   "word": "Entre",
+   "start": 2.48,
+   "end": 2.7
+  },
+  {
+   "word": "a",
+   "start": 2.7,
+   "end": 2.9
+  },
+  {
+   "word": "cruz",
+   "start": 2.9,
+   "end": 3.22
+  },
+  {
+   "word": "e",
+   "start": 3.22,
+   "end": 3.3
+  },
+  {
+   "word": "a",
+   "start": 3.3,
+   "end": 3.38
+  },
+  {
+   "word": "ressurreição,",
+   "start": 3.38,
+   "end": 4.0
+  },
+  {
+   "word": "Jesus",
+   "start": 4.26,
+   "end": 4.54
+  },
+  {
+   "word": "passou",
+   "start": 4.54,
+   "end": 4.92
+  },
+  {
+   "word": "três",
+   "start": 4.92,
+   "end": 5.4
+  },
+  {
+   "word": "dias",
+   "start": 5.4,
+   "end": 5.78
+  },
+  {
+   "word": "longe",
+   "start": 5.78,
+   "end": 6.2
+  },
+  {
+   "word": "dos",
+   "start": 6.2,
+   "end": 6.54
+  },
+  {
+   "word": "olhos",
+   "start": 6.54,
+   "end": 6.76
+  },
+  {
+   "word": "dos",
+   "start": 6.76,
+   "end": 7.02
+  },
+  {
+   "word": "discípulos.",
+   "start": 7.02,
+   "end": 7.56
+  },
+  {
+   "word": "Mas",
+   "start": 7.98,
+   "end": 8.12
+  },
+  {
+   "word": "existem",
+   "start": 8.12,
+   "end": 8.42
+  },
+  {
+   "word": "passagens",
+   "start": 8.42,
+   "end": 9.08
+  },
+  {
+   "word": "na",
+   "start": 9.08,
+   "end": 9.3
+  },
+  {
+   "word": "Bíblia",
+   "start": 9.3,
+   "end": 9.68
+  },
+  {
+   "word": "que",
+   "start": 9.68,
+   "end": 9.84
+  },
+  {
+   "word": "revelam",
+   "start": 9.84,
+   "end": 10.24
+  },
+  {
+   "word": "algo",
+   "start": 10.24,
+   "end": 10.5
+  },
+  {
+   "word": "surpreendente",
+   "start": 10.5,
+   "end": 11.5
+  },
+  {
+   "word": "sobre",
+   "start": 11.5,
+   "end": 11.86
+  },
+  {
+   "word": "onde",
+   "start": 11.86,
+   "end": 12.2
+  },
+  {
+   "word": "Ele",
+   "start": 12.2,
+   "end": 12.36
+  },
+  {
+   "word": "esteve.",
+   "start": 12.36,
+   "end": 12.78
+  },
+  {
+   "word": "O",
+   "start": 13.1,
+   "end": 13.2
+  },
+  {
+   "word": "Credo",
+   "start": 13.2,
+   "end": 13.58
+  },
+  {
+   "word": "dos",
+   "start": 13.58,
+   "end": 13.72
+  },
+  {
+   "word": "Apóstolos,",
+   "start": 13.72,
+   "end": 14.5
+  },
+  {
+   "word": "recitado",
+   "start": 14.66,
+   "end": 15.08
+  },
+  {
+   "word": "há",
+   "start": 15.08,
+   "end": 15.28
+  },
+  {
+   "word": "séculos,",
+   "start": 15.28,
+   "end": 15.64
+  },
+  {
+   "word": "afirma",
+   "start": 16.08,
+   "end": 16.46
+  },
+  {
+   "word": "que",
+   "start": 16.46,
+   "end": 16.6
+  },
+  {
+   "word": "Jesus",
+   "start": 16.6,
+   "end": 16.92
+  },
+  {
+   "word": "desceu",
+   "start": 16.92,
+   "end": 17.56
+  },
+  {
+   "word": "à",
+   "start": 17.56,
+   "end": 17.7
+  },
+  {
+   "word": "mansão",
+   "start": 17.7,
+   "end": 18.1
+  },
+  {
+   "word": "dos",
+   "start": 18.1,
+   "end": 18.28
+  },
+  {
+   "word": "mortos.",
+   "start": 18.28,
+   "end": 18.8
+  },
+  {
+   "word": "Em",
+   "start": 19.16,
+   "end": 19.28
+  },
+  {
+   "word": "algumas",
+   "start": 19.28,
+   "end": 19.54
+  },
+  {
+   "word": "traduções",
+   "start": 19.54,
+   "end": 20.06
+  },
+  {
+   "word": "antigas,",
+   "start": 20.06,
+   "end": 20.76
+  },
+  {
+   "word": "aparece",
+   "start": 20.88,
+   "end": 21.2
+  },
+  {
+   "word": "a",
+   "start": 21.2,
+   "end": 21.4
+  },
+  {
+   "word": "expressão:",
+   "start": 21.4,
+   "end": 21.98
+  },
+  {
+   "word": "desceu",
+   "start": 21.98,
+   "end": 22.78
+  },
+  {
+   "word": "ao",
+   "start": 22.78,
+   "end": 22.94
+  },
+  {
+   "word": "inferno.",
+   "start": 22.94,
+   "end": 23.66
+  },
+  {
+   "word": "Mas",
+   "start": 23.94,
+   "end": 24.12
+  },
+  {
+   "word": "existe",
+   "start": 24.12,
+   "end": 24.42
+  },
+  {
+   "word": "um",
+   "start": 24.42,
+   "end": 24.56
+  },
+  {
+   "word": "detalhe",
+   "start": 24.56,
+   "end": 25.08
+  },
+  {
+   "word": "que",
+   "start": 25.08,
+   "end": 25.22
+  },
+  {
+   "word": "muita",
+   "start": 25.22,
+   "end": 25.6
+  },
+  {
+   "word": "gente",
+   "start": 25.6,
+   "end": 25.98
+  },
+  {
+   "word": "desconhece.",
+   "start": 25.98,
+   "end": 26.72
+  },
+  {
+   "word": "A",
+   "start": 26.72,
+   "end": 27.06
+  },
+  {
+   "word": "palavra",
+   "start": 27.06,
+   "end": 27.34
+  },
+  {
+   "word": "não",
+   "start": 27.34,
+   "end": 27.58
+  },
+  {
+   "word": "se",
+   "start": 27.58,
+   "end": 27.76
+  },
+  {
+   "word": "refere",
+   "start": 27.76,
+   "end": 28.14
+  },
+  {
+   "word": "necessariamente",
+   "start": 28.14,
+   "end": 28.94
+  },
+  {
+   "word": "ao",
+   "start": 28.94,
+   "end": 29.18
+  },
+  {
+   "word": "inferno",
+   "start": 29.18,
+   "end": 29.76
+  },
+  {
+   "word": "como",
+   "start": 29.76,
+   "end": 29.96
+  },
+  {
+   "word": "lugar",
+   "start": 29.96,
+   "end": 30.3
+  },
+  {
+   "word": "de",
+   "start": 30.3,
+   "end": 30.46
+  },
+  {
+   "word": "castigo",
+   "start": 30.46,
+   "end": 30.88
+  },
+  {
+   "word": "eterno.",
+   "start": 30.88,
+   "end": 31.46
+  },
+  {
+   "word": "Ela",
+   "start": 31.58,
+   "end": 31.72
+  },
+  {
+   "word": "está",
+   "start": 31.72,
+   "end": 31.92
+  },
+  {
+   "word": "relacionada",
+   "start": 31.92,
+   "end": 32.52
+  },
+  {
+   "word": "ao",
+   "start": 32.52,
+   "end": 32.74
+  },
+  {
+   "word": "Hades,",
+   "start": 32.74,
+   "end": 33.12
+  },
+  {
+   "word": "ou",
+   "start": 33.46,
+   "end": 33.54
+  },
+  {
+   "word": "Sheol,",
+   "start": 33.54,
+   "end": 34.2
+  },
+  {
+   "word": "entendido",
+   "start": 34.2,
+   "end": 34.86
+  },
+  {
+   "word": "como",
+   "start": 34.86,
+   "end": 35.14
+  },
+  {
+   "word": "a",
+   "start": 35.14,
+   "end": 35.4
+  },
+  {
+   "word": "morada",
+   "start": 35.4,
+   "end": 35.84
+  },
+  {
+   "word": "dos",
+   "start": 35.84,
+   "end": 36.08
+  },
+  {
+   "word": "mortos.",
+   "start": 36.08,
+   "end": 36.56
+  },
+  {
+   "word": "Em",
+   "start": 36.94,
+   "end": 37.06
+  },
+  {
+   "word": "1",
+   "start": 37.06,
+   "end": 37.26
+  },
+  {
+   "word": "Pedro,",
+   "start": 37.26,
+   "end": 37.78
+  },
+  {
+   "word": "capítulo",
+   "start": 37.96,
+   "end": 38.3
+  },
+  {
+   "word": "3,",
+   "start": 38.3,
+   "end": 38.64
+  },
+  {
+   "word": "versículos",
+   "start": 38.88,
+   "end": 39.24
+  },
+  {
+   "word": "18",
+   "start": 39.24,
+   "end": 39.78
+  },
+  {
+   "word": "a",
+   "start": 39.78,
+   "end": 39.98
+  },
+  {
+   "word": "20,",
+   "start": 39.98,
+   "end": 40.24
+  },
+  {
+   "word": "encontramos",
+   "start": 40.6,
+   "end": 40.84
+  },
+  {
+   "word": "uma",
+   "start": 40.84,
+   "end": 41.28
+  },
+  {
+   "word": "passagem",
+   "start": 41.28,
+   "end": 41.88
+  },
+  {
+   "word": "intrigante:",
+   "start": 41.88,
+   "end": 42.56
+  },
+  {
+   "word": "Jesus",
+   "start": 42.94,
+   "end": 43.26
+  },
+  {
+   "word": "foi",
+   "start": 43.26,
+   "end": 43.76
+  },
+  {
+   "word": "e",
+   "start": 43.76,
+   "end": 44.08
+  },
+  {
+   "word": "pregou",
+   "start": 44.08,
+   "end": 44.46
+  },
+  {
+   "word": "aos",
+   "start": 44.46,
+   "end": 44.7
+  },
+  {
+   "word": "espíritos",
+   "start": 44.7,
+   "end": 45.32
+  },
+  {
+   "word": "em",
+   "start": 45.32,
+   "end": 45.56
+  },
+  {
+   "word": "prisão.",
+   "start": 45.56,
+   "end": 46.0
+  },
+  {
+   "word": "Já",
+   "start": 46.32,
+   "end": 46.54
+  },
+  {
+   "word": "em",
+   "start": 46.54,
+   "end": 46.68
+  },
+  {
+   "word": "Efésios,",
+   "start": 46.68,
+   "end": 47.24
+  },
+  {
+   "word": "capítulo",
+   "start": 47.4,
+   "end": 47.74
+  },
+  {
+   "word": "4,",
+   "start": 47.74,
+   "end": 48.14
+  },
+  {
+   "word": "Paulo",
+   "start": 48.4,
+   "end": 48.64
+  },
+  {
+   "word": "fala",
+   "start": 48.64,
+   "end": 48.98
+  },
+  {
+   "word": "sobre",
+   "start": 48.98,
+   "end": 49.26
+  },
+  {
+   "word": "a",
+   "start": 49.26,
+   "end": 49.38
+  },
+  {
+   "word": "descida",
+   "start": 49.38,
+   "end": 49.8
+  },
+  {
+   "word": "de",
+   "start": 49.8,
+   "end": 49.98
+  },
+  {
+   "word": "Cristo",
+   "start": 49.98,
+   "end": 50.3
+  },
+  {
+   "word": "às",
+   "start": 50.3,
+   "end": 50.5
+  },
+  {
+   "word": "regiões",
+   "start": 50.5,
+   "end": 50.94
+  },
+  {
+   "word": "inferiores",
+   "start": 50.94,
+   "end": 51.66
+  },
+  {
+   "word": "da",
+   "start": 51.66,
+   "end": 51.86
+  },
+  {
+   "word": "Terra.",
+   "start": 51.86,
+   "end": 52.2
+  },
+  {
+   "word": "E",
+   "start": 52.2,
+   "end": 52.62
+  },
+  {
+   "word": "em",
+   "start": 52.62,
+   "end": 52.74
+  },
+  {
+   "word": "Apocalipse",
+   "start": 52.74,
+   "end": 53.3
+  },
+  {
+   "word": "1:18,",
+   "start": 53.3,
+   "end": 54.5
+  },
+  {
+   "word": "o",
+   "start": 54.5,
+   "end": 54.56
+  },
+  {
+   "word": "próprio",
+   "start": 54.56,
+   "end": 54.96
+  },
+  {
+   "word": "Jesus",
+   "start": 54.96,
+   "end": 55.32
+  },
+  {
+   "word": "declara:",
+   "start": 55.32,
+   "end": 56.02
+  },
+  {
+   "word": "Tenho",
+   "start": 56.24,
+   "end": 56.42
+  },
+  {
+   "word": "as",
+   "start": 56.42,
+   "end": 56.64
+  },
+  {
+   "word": "chaves",
+   "start": 56.64,
+   "end": 56.96
+  },
+  {
+   "word": "da",
+   "start": 56.96,
+   "end": 57.18
+  },
+  {
+   "word": "morte",
+   "start": 57.18,
+   "end": 57.62
+  },
+  {
+   "word": "e",
+   "start": 57.62,
+   "end": 57.96
+  },
+  {
+   "word": "do",
+   "start": 57.96,
+   "end": 58.1
+  },
+  {
+   "word": "inferno.",
+   "start": 58.1,
+   "end": 58.7
+  },
+  {
+   "word": "Mas",
+   "start": 59.0,
+   "end": 59.14
+  },
+  {
+   "word": "o",
+   "start": 59.14,
+   "end": 59.26
+  },
+  {
+   "word": "que",
+   "start": 59.26,
+   "end": 59.38
+  },
+  {
+   "word": "isso",
+   "start": 59.38,
+   "end": 59.6
+  },
+  {
+   "word": "significa?",
+   "start": 59.6,
+   "end": 60.04
+  },
+  {
+   "word": "Uma",
+   "start": 60.56,
+   "end": 60.7
+  },
+  {
+   "word": "interpretação",
+   "start": 60.7,
+   "end": 61.38
+  },
+  {
+   "word": "cristã",
+   "start": 61.38,
+   "end": 61.78
+  },
+  {
+   "word": "antiga",
+   "start": 61.78,
+   "end": 62.28
+  },
+  {
+   "word": "ensina",
+   "start": 62.28,
+   "end": 62.8
+  },
+  {
+   "word": "que",
+   "start": 62.8,
+   "end": 62.94
+  },
+  {
+   "word": "Jesus",
+   "start": 62.94,
+   "end": 63.26
+  },
+  {
+   "word": "desceu",
+   "start": 63.26,
+   "end": 63.84
+  },
+  {
+   "word": "à",
+   "start": 63.84,
+   "end": 63.96
+  },
+  {
+   "word": "mansão",
+   "start": 63.96,
+   "end": 64.34
+  },
+  {
+   "word": "dos",
+   "start": 64.34,
+   "end": 64.52
+  },
+  {
+   "word": "mortos",
+   "start": 64.52,
+   "end": 65.04
+  },
+  {
+   "word": "para",
+   "start": 65.04,
+   "end": 65.26
+  },
+  {
+   "word": "anunciar",
+   "start": 65.26,
+   "end": 65.78
+  },
+  {
+   "word": "sua",
+   "start": 65.78,
+   "end": 65.96
+  },
+  {
+   "word": "vitória",
+   "start": 65.96,
+   "end": 66.46
+  },
+  {
+   "word": "sobre",
+   "start": 66.46,
+   "end": 66.76
+  },
+  {
+   "word": "a",
+   "start": 66.76,
+   "end": 66.88
+  },
+  {
+   "word": "morte",
+   "start": 66.88,
+   "end": 67.22
+  },
+  {
+   "word": "e",
+   "start": 67.22,
+   "end": 67.54
+  },
+  {
+   "word": "libertar",
+   "start": 67.54,
+   "end": 67.96
+  },
+  {
+   "word": "os",
+   "start": 67.96,
+   "end": 68.12
+  },
+  {
+   "word": "justos",
+   "start": 68.12,
+   "end": 68.6
+  },
+  {
+   "word": "que",
+   "start": 68.6,
+   "end": 68.78
+  },
+  {
+   "word": "aguardavam",
+   "start": 68.78,
+   "end": 69.34
+  },
+  {
+   "word": "a",
+   "start": 69.34,
+   "end": 69.48
+  },
+  {
+   "word": "salvação.",
+   "start": 69.48,
+   "end": 70.06
+  },
+  {
+   "word": "Outras",
+   "start": 70.32,
+   "end": 70.62
+  },
+  {
+   "word": "tradições",
+   "start": 70.62,
+   "end": 71.1
+  },
+  {
+   "word": "cristãs",
+   "start": 71.1,
+   "end": 71.86
+  },
+  {
+   "word": "interpretam",
+   "start": 71.86,
+   "end": 72.4
+  },
+  {
+   "word": "essas",
+   "start": 72.4,
+   "end": 72.6
+  },
+  {
+   "word": "passagens",
+   "start": 72.6,
+   "end": 73.22
+  },
+  {
+   "word": "de",
+   "start": 73.22,
+   "end": 73.42
+  },
+  {
+   "word": "maneira",
+   "start": 73.42,
+   "end": 73.66
+  },
+  {
+   "word": "diferente.",
+   "start": 73.66,
+   "end": 74.24
+  },
+  {
+   "word": "Mas",
+   "start": 74.62,
+   "end": 74.78
+  },
+  {
+   "word": "a",
+   "start": 74.78,
+   "end": 74.88
+  },
+  {
+   "word": "mensagem",
+   "start": 74.88,
+   "end": 75.3
+  },
+  {
+   "word": "central",
+   "start": 75.3,
+   "end": 75.8
+  },
+  {
+   "word": "permanece:",
+   "start": 75.8,
+   "end": 76.54
+  },
+  {
+   "word": "a",
+   "start": 76.84,
+   "end": 76.94
+  },
+  {
+   "word": "morte",
+   "start": 76.94,
+   "end": 77.34
+  },
+  {
+   "word": "não",
+   "start": 77.34,
+   "end": 77.72
+  },
+  {
+   "word": "conseguiu",
+   "start": 77.72,
+   "end": 78.38
+  },
+  {
+   "word": "deter",
+   "start": 78.38,
+   "end": 78.72
+  },
+  {
+   "word": "Jesus.",
+   "start": 78.72,
+   "end": 79.14
+  },
+  {
+   "word": "Ele",
+   "start": 79.14,
+   "end": 79.72
+  },
+  {
+   "word": "entrou",
+   "start": 79.72,
+   "end": 80.08
+  },
+  {
+   "word": "no",
+   "start": 80.08,
+   "end": 80.18
+  },
+  {
+   "word": "domínio",
+   "start": 80.18,
+   "end": 80.7
+  },
+  {
+   "word": "da",
+   "start": 80.7,
+   "end": 80.8
+  },
+  {
+   "word": "morte",
+   "start": 80.8,
+   "end": 81.18
+  },
+  {
+   "word": "e",
+   "start": 81.18,
+   "end": 81.52
+  },
+  {
+   "word": "ressuscitou",
+   "start": 81.52,
+   "end": 82.26
+  },
+  {
+   "word": "vitorioso.",
+   "start": 82.36,
+   "end": 83.06
+  },
+  {
+   "word": "Jesus",
+   "start": 83.38,
+   "end": 83.74
+  },
+  {
+   "word": "não",
+   "start": 83.74,
+   "end": 84.1
+  },
+  {
+   "word": "foi",
+   "start": 84.1,
+   "end": 84.46
+  },
+  {
+   "word": "derrotado",
+   "start": 84.46,
+   "end": 85.06
+  },
+  {
+   "word": "pela",
+   "start": 85.06,
+   "end": 85.22
+  },
+  {
+   "word": "morte.",
+   "start": 85.22,
+   "end": 85.68
+  },
+  {
+   "word": "Ele",
+   "start": 85.92,
+   "end": 86.06
+  },
+  {
+   "word": "venceu",
+   "start": 86.06,
+   "end": 86.6
+  },
+  {
+   "word": "aquilo",
+   "start": 86.6,
+   "end": 86.84
+  },
+  {
+   "word": "que",
+   "start": 86.84,
+   "end": 87.08
+  },
+  {
+   "word": "parecia",
+   "start": 87.08,
+   "end": 87.58
+  },
+  {
+   "word": "impossível",
+   "start": 87.58,
+   "end": 88.46
+  },
+  {
+   "word": "vencer.",
+   "start": 88.46,
+   "end": 88.9
+  },
+  {
+   "word": "Você",
+   "start": 89.2,
+   "end": 89.4
+  },
+  {
+   "word": "já",
+   "start": 89.4,
+   "end": 89.56
+  },
+  {
+   "word": "conhecia",
+   "start": 89.56,
+   "end": 90.0
+  },
+  {
+   "word": "essa",
+   "start": 90.0,
+   "end": 90.2
+  },
+  {
+   "word": "passagem?",
+   "start": 90.2,
+   "end": 90.76
+  },
+  {
+   "word": "Comente",
+   "start": 90.96,
+   "end": 91.44
+  },
+  {
+   "word": "e",
+   "start": 91.44,
+   "end": 91.56
+  },
+  {
+   "word": "compartilhe",
+   "start": 91.56,
+   "end": 92.18
+  },
+  {
+   "word": "essa",
+   "start": 92.18,
+   "end": 92.3
+  },
+  {
+   "word": "mensagem",
+   "start": 92.3,
+   "end": 92.8
+  },
+  {
+   "word": "com",
+   "start": 92.8,
+   "end": 92.94
+  },
+  {
+   "word": "alguém!",
+   "start": 92.94,
+   "end": 93.18
+  }
+ ]
+}
