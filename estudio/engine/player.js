@@ -14,7 +14,7 @@ const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; 
 async function loadFonts() {
   const F = [['Fredoka', '600', 'fredoka/files/fredoka-latin-600-normal.woff2'], ['Fredoka', '700', 'fredoka/files/fredoka-latin-700-normal.woff2'],
     ['Nunito', '800', 'nunito/files/nunito-latin-800-normal.woff2'], ['Nunito', '900', 'nunito/files/nunito-latin-900-normal.woff2'],
-    ['Playfair Display', '900', 'playfair-display/files/playfair-display-latin-900-italic.woff2', 'italic'], ['Playfair Display', '700', 'playfair-display/files/playfair-display-latin-700-normal.woff2'], ['Playfair Display', '900', 'playfair-display/files/playfair-display-latin-900-normal.woff2']];
+    ['Playfair Display', '900', 'playfair-display/files/playfair-display-latin-900-italic.woff2', 'italic'], ['Playfair Display', '700', 'playfair-display/files/playfair-display-latin-700-normal.woff2'], ['Playfair Display', '900', 'playfair-display/files/playfair-display-latin-900-normal.woff2'], ['Bungee', '400', 'bungee/files/bungee-latin-400-normal.woff2'], ['Anton', '400', 'anton/files/anton-latin-400-normal.woff2']];
   try { const dg = new FontFace('Digits', 'url(/node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff2)', { weight: '900', unicodeRange: 'U+0030-0039' }); await dg.load(); document.fonts.add(dg); } catch (e) {}
   for (const [fam, w, file, style] of F) { try { const ff = new FontFace(fam, `url(/node_modules/@fontsource/${file})`, { weight: w, style: style || 'normal' }); await ff.load(); document.fonts.add(ff); } catch (e) { console.log('font missing', fam, w); } }
 }

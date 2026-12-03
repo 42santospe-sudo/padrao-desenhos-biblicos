@@ -15,8 +15,9 @@ Este repositório guarda o estúdio de vídeos animados bíblicos do usuário. F
 4. Whisper baixa o modelo do huggingface.co (já liberado na rede do ambiente).
 
 ## Ajustes feitos no estúdio (em relação ao kit original do plugin)
-- `engine/styles.js`: estilo `dore` (chiaroscuro bíblico).
-- `engine/player.js`: fontes Playfair Display retas (700/900) e fonte `Digits` (números alinhados).
+- `engine/styles.js`: estilo `dore` (chiaroscuro bíblico) e estilo `sa90` (mundo aberto anos 90).
+- `engine/player.js`: fontes Playfair Display retas (700/900), fonte `Digits` (números alinhados), `Bungee` e `Anton`
+  (`@fontsource/bungee`, `@fontsource/anton` no package.json).
 - `render.mjs`: `CHROME_PATH` / Chromium pré-instalado.
 - `audio/mix.py`: opção `--no-voice` (trilha sem narração, só se o usuário pedir).
 - `tools-extra/coins.py`: sintetiza sons de moedas de prata. `tools-extra/make_shots.py`: exemplo de geração do shots.json.
@@ -42,6 +43,15 @@ O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` as
   a pedido do usuário. Peças em `scenes/kit.js`: perfil de Pilatos (sem capuz, manto vermelho com fíbula), soldado com elmo,
   pretório romano, varanda com multidão (`mob` com punhos e tochas), palácio de Herodes, mãos/jarro/bacia/água.
   Narração com 2,6 s de silêncio acrescentado no fim (`input/voiceover_pad.mp3`) para a pergunta final "respirar".
+
+- `projects/anos-90` — "Acordando em 1995" (16:9, 25 cenas, **todas em 3D**): estilo `sa90` (jogo de mundo aberto
+  anos 90: low-poly, cel-shading, contorno preto, neblina quente de cidade). Sem logo/nome/personagens de jogos reais.
+  Peças em `scenes/kit.js`: herói articulado (`person(HERO)`: bigode, camisa preta com faixa branca, bermuda, chinelo)
+  com `reach()` (IK de braço) e `lookAt()`; pedestres coloridos; rua (`street`), casa do herói (`heroHouse` + `room90`),
+  quarto moderno, carros/lowrider, palmeiras, orelhão, locadora (fachada + interior), telhado com cidade, torres do
+  futuro; telas animadas (PC conectando, jogo pixelado, celular); cartões "DIA N" e pergunta final (fonte Bungee).
+  Trilha: `python3 tools-extra/boombap.py estudio <saida.wav>` (boom-bap/G-funk 90 BPM sintetizado).
+  Efeitos: `python3 tools-extra/sons_anos90.py estudio <pasta>` (modem, orelhão, K7, CD, sons de jogo, ambientes).
 
 ## Som próprio (sem arquivos de terceiros)
 - `python3 tools-extra/sons_palacio.py estudio estudio/projects/<slug>/sfx` sintetiza: água (jarro, mãos, gotas), passos em

@@ -1,0 +1,24 @@
+{
+ "title": "Acordando em 1995",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "sa90",
+ "voiceover": "input/voiceover.mp3",
+ "script": null,
+ "duration": 79.491,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0.6,
+ "fadeOut": 1.6,
+ "music": {
+  "enabled": true,
+  "gainDb": -15,
+  "file": "audio/boombap.wav"
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

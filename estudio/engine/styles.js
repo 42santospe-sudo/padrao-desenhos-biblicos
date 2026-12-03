@@ -92,5 +92,17 @@ export const STYLES = {
       golden: { sky: ['#4a7a70', '#e0a050', '#f6dca8'], rim: '#f6c87a' },
     },
   },
+  sa90: {
+    name: 'Mundo Aberto 90', desc: 'Jogo 3D de mundo aberto anos 90: sol forte, neblina quente de cidade, cores chapadas, sombras duras.',
+    ink: '#111111', inkFar: '#3a3630', feature: '#fff8e8', rimWidth: 3,
+    ui: { ...UI, card: 'rgba(10,10,10,.85)', cardLine: 'rgba(255,255,255,.3)', text: '#ffffff', sub: '#d8d0c0', accent: '#e8b83a', gold: '#f2c23a', cream: '#fff6e0', blueprint: '#9ad0e8', bpBg: '#101820', good: '#7ad84a' },
+    grade: { contrast: 1.06, sat: 1.1, lift: [0.02, 0.012, 0.0], gamma: [1.02, 1.0, 0.95], gain: [1.05, 1.0, 0.9], vignette: 0.32, grain: 0.025, bloom: 0.35 },
+    moods: {
+      day: { sky: ['#4f8fd0', '#8fc0e0', '#e8e0c0'], ambient: '#9aa8c0', key: '#fff0c8', rim: '#fff0d0', wall: '#c8b898', floor: '#6a645a', dark: '#4a4438', practical: '#ffe2a8', grass: '#6a9a40', road: '#4a4844', fog: '#e2d8b8' },
+      golden: { sky: ['#4a5a96', '#d8885a', '#ffcf86'], ambient: '#8a7a90', key: '#ffbe70', rim: '#ffc070', wall: '#b08a6a', floor: '#5a4a40', dark: '#3a2a26', practical: '#ffd890', grass: '#5a7a3a', road: '#46403e', fog: '#e8a878' },
+      night: { sky: ['#0a1030', '#1c2a58', '#3a3a6a'], ambient: '#3a4470', key: '#a8b8ff', rim: '#a8b8ff', wall: '#2a2e48', floor: '#1e2030', dark: '#10121e', practical: '#ffb860', fog: '#2a3050' },
+      interiorWarm: { sky: ['#e8c89a', '#f2d8b0'], ambient: '#a89080', key: '#fff0d0', rim: '#ffd8a0', wall: '#b89a78', floor: '#6a5040', dark: '#3a2a22', practical: '#ffd28a', fog: '#c8a888' },
+    },
+  },
 };
 export const STYLE_IDS = Object.keys(STYLES);
