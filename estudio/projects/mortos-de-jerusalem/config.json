@@ -1,0 +1,23 @@
+{
+ "title": "Os mortos de Jerusalem ressuscitaram",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "dore",
+ "voiceover": "input/voiceover_pad.mp3",
+ "script": "input/script.txt",
+ "duration": 68.598,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0.8,
+ "fadeOut": 2.0,
+ "music": {
+  "enabled": true,
+  "gainDb": -13
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -3
+ },
+ "loudness": -14
+}

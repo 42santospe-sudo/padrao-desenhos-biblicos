@@ -43,10 +43,18 @@ O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` as
   pretório romano, varanda com multidão (`mob` com punhos e tochas), palácio de Herodes, mãos/jarro/bacia/água.
   Narração com 2,6 s de silêncio acrescentado no fim (`input/voiceover_pad.mp3`) para a pergunta final "respirar".
 
+- `projects/mortos-de-jerusalem` — Os mortos de Jerusalém ressuscitaram? (Mt 27:45-54; 28:1-10). 16:9, **sem nenhum texto na tela**
+  (pedido do usuário). Peças em `scenes/pecas.js`: crucificado (Jesus com cabelo longo/barba e pano de linho), Gólgota com
+  três cruzes e céu que escurece (`darkSky(k)`), túmulos na rocha com pedra de rolar (`tomb`, `tombHill`), véu do templo
+  que se rasga (`sanctuary(tear)`), menorá, rocha que se parte (`boulder`), centurião (figura e perfil com elmo), santos
+  ressuscitados (`saint`), porta da cidade (`cityGate`), pergaminho. Abertura 3D: vale de sepulcros com rochas irregulares.
+
 ## Som próprio (sem arquivos de terceiros)
 - `python3 tools-extra/sons_palacio.py estudio estudio/projects/<slug>/sfx` sintetiza: água (jarro, mãos, gotas), passos em
   pedra, passos de soldados, tecido, correntes, porta e ambientes em loop (palácio, Herodes/tochas, quarto à noite).
   Normalize para −18 LUFS antes de usar (ver projeto pilatos).
+- `python3 tools-extra/sons_terremoto.py estudio estudio/projects/<slug>/sfx` sintetiza: véu rasgando, terremoto, rocha
+  partindo, pedrinhas caindo, pedra de túmulo rolando e ambiente de túmulo em loop.
 - `audio/mix.py` aceita caminho de arquivo tanto em `sfx` quanto em `amb` (ex.: `"amb": {"name": "sfx/amb_palace.wav"}`).
 - Conferência: a narração deve ficar 13–20 dB acima de música+efeitos (`mix.py --no-voice` gera só a cama para medir).
 
