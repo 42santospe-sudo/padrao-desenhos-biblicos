@@ -41,7 +41,7 @@ cores:
 # Onde fica a parte em branco da placa dentro de mascote/bil_placa.png.
 # Números de 0 a 1: x/y = canto de cima-esquerda, largura/altura = tamanho
 # (0.5 = metade da imagem). "giro" em graus, se a placa estiver torta.
-placa_area: {x: 0.15, y: 0.05, largura: 0.70, altura: 0.30, giro: 0}
+placa_area: {x: 0.025, y: 0.085, largura: 0.355, altura: 0.20, giro: -2}
 placa_cor_letra: "#3B1F0E"
 
 # --------------------------- CENAS ---------------------------
@@ -58,6 +58,8 @@ cenas:
     inicio: 4
     fim: 10
     bil: mascote/bil_placa.png
+    bil_altura: 1000
+    bil_x: 70          # empurra o Bil para a direita (negativo = esquerda)
     placa: "CHURRASCO"
     titulo: "CHURRASCO"
     subtitulo: "picanha e maminha"
@@ -71,6 +73,8 @@ cenas:
     inicio: 10
     fim: 15
     bil: mascote/bil_placa.png
+    bil_altura: 1000
+    bil_x: 70          # empurra o Bil para a direita (negativo = esquerda)
     placa: "PANELA"
     titulo: "PANELA"
     subtitulo: "acém e músculo"
@@ -82,6 +86,8 @@ cenas:
     inicio: 15
     fim: 20
     bil: mascote/bil_placa.png
+    bil_altura: 1000
+    bil_x: 70          # empurra o Bil para a direita (negativo = esquerda)
     placa: "FORNO"
     titulo: "FORNO"
     subtitulo: "coxão suíno"
@@ -92,6 +98,8 @@ cenas:
     inicio: 20
     fim: 24
     bil: mascote/bil_placa.png
+    bil_altura: 1000
+    bil_x: 70          # empurra o Bil para a direita (negativo = esquerda)
     placa: "ASSADO"
     titulo: "ASSADO"
     subtitulo: "costelinha suína"

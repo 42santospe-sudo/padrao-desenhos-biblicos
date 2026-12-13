@@ -490,14 +490,16 @@ def bil_com_placa(im, texto, area, cor_letra):
     while True:
         f = fonte(FONTE_PLACA, tam)
         bb = ImageDraw.Draw(im).textbbox((0, 0), texto, font=f)
-        if (bb[2] - bb[0]) <= lw * 0.86 and (bb[3] - bb[1]) <= lh * 0.7 or tam < 12:
+        if (bb[2] - bb[0]) <= lw * 0.92 and (bb[3] - bb[1]) <= lh * 0.7 or tam < 12:
             break
         tam -= 2
     camada = Image.new("RGBA", (int(lw), int(lh)), (0, 0, 0, 0))
     d = ImageDraw.Draw(camada)
     cx, cy = lw / 2, lh / 2
-    d.text((cx, cy + max(2, tam // 22)), texto, font=f, fill=(255, 235, 200, 140), anchor="mm")   # brilho (entalhe)
-    d.text((cx, cy), texto, font=f, fill=cor(cor_letra), anchor="mm")
+    grosso = max(1, tam // 28)
+    d.text((cx, cy + max(2, tam // 18)), texto, font=f, fill=(255, 235, 200, 150), anchor="mm",
+           stroke_width=grosso, stroke_fill=(255, 235, 200, 150))   # brilho (entalhe)
+    d.text((cx, cy), texto, font=f, fill=cor(cor_letra), anchor="mm", stroke_width=grosso, stroke_fill=cor(cor_letra))
     giro = float(area.get("giro", 0) or 0)
     if giro:
         camada = camada.rotate(-giro, Image.BICUBIC, expand=True)
@@ -543,8 +545,8 @@ def main():
             p["itens"].append((t, y, 0.15 + 0.2 * k)); y += t.height + 6
         fotos = ce.get("fotos") or []
         if fotos:
-            topo, baixo = y + 20, H - alt_bil + 70
-            alt = int(min(430, baixo - topo - 70))
+            topo, baixo = y + 20, H - alt_bil + 5
+            alt = int(min(430, baixo - topo - 60))
             dur = ce["fim"] - ce["inicio"]
             ps = pausas_cena.get(i, [])
             base_t = ps[0] - ce["inicio"] - 0.15 if ps and ps[0] - ce["inicio"] < dur * 0.7 else dur * 0.28
@@ -595,7 +597,7 @@ def main():
         bi = bi.resize((int(bi.width * esc), int(bi.height * esc * (1 + 0.02 * fala))), Image.BILINEAR)
         bi = bi.rotate(giro, Image.BICUBIC, expand=True)
         by = H - bi.height + 40 + 10 * math.sin(2 * math.pi * t / 0.9) * (0.3 + fala) + 300 * ease_in(saindo) * 0
-        bx = W / 2 - bi.width / 2 + math.sin(math.radians(giro)) * bi.height * 0.45
+        bx = W / 2 - bi.width / 2 + float(ce.get("bil_x", 0)) + math.sin(math.radians(giro)) * bi.height * 0.45
         colar(fr, bi, bx, by + 260 * saindo * (i + 1 < len(cenas) and cenas[i + 1].get("bil") != ce.get("bil")))
 
         # --- fotos deslizando
