@@ -1,0 +1,108 @@
+# =====================================================================
+#  VÍDEO DO BIL — Frigorífico Boi Forte
+#  Edite só este arquivo. Depois rode:  python3 gerar_video.py
+#  (para outro vídeo: copie este arquivo, ex. natal.yaml, e rode
+#   python3 gerar_video.py natal.yaml)
+#
+#  Dicas de edição:
+#   - Textos sempre entre aspas: "assim".
+#   - Mantenha os espaços do começo das linhas (a "escadinha").
+#   - Nome de foto pode ir sem extensão (cortes/picanha acha .jpg, .png...).
+# =====================================================================
+
+saida: saida/bil_cortes.mp4
+duracao: 30            # segundos (se a narração for maior, o vídeo cresce)
+
+narracao:
+  arquivo: audio/narracao.mp3     # narração completa num arquivo só
+  ajustar_pelas_pausas: sim       # sim = acha as trocas de cena pelas pausas da fala
+  comeca_em: 0.2                  # segundos de respiro antes da 1ª fala
+  # Se preferir uma faixa por cena, apague "arquivo" acima e
+  # coloque  audio: audio/cena1.mp3  dentro de cada cena.
+
+musica:
+  arquivo: audio/musica.mp3
+  volume: 0.14         # 0.10 = bem baixinha · 0.20 = mais presente
+
+logo: logo/logo_boi_forte.png
+logo_pequeno_no_topo: sim   # logo pequeno no canto em todas as cenas (menos a final)
+
+cores:
+  fundo_cima: "#FFB627"     # amarelo-sol
+  fundo_baixo: "#C2361A"    # vermelho-telha
+  titulo: "#FFE14D"         # amarelo dos títulos
+  texto: "#FFFFFF"
+  contorno: "#4A1C0B"       # marrom escuro em volta das letras
+  etiqueta: "#B3261E"       # fundo das etiquetas das fotos
+  whatsapp: "#25D366"
+
+# Onde fica a parte em branco da placa dentro de mascote/bil_placa.png.
+# Números de 0 a 1: x/y = canto de cima-esquerda, largura/altura = tamanho
+# (0.5 = metade da imagem). "giro" em graus, se a placa estiver torta.
+placa_area: {x: 0.15, y: 0.05, largura: 0.70, altura: 0.30, giro: 0}
+placa_cor_letra: "#3B1F0E"
+
+# --------------------------- CENAS ---------------------------
+# inicio/fim em segundos. Se "ajustar_pelas_pausas" for sim e houver
+# narração, estes tempos são só o ponto de partida.
+cenas:
+  - nome: abertura
+    inicio: 0
+    fim: 4
+    bil: mascote/bil_tabua.png
+    bil_altura: 1250
+
+  - nome: churrasco
+    inicio: 4
+    fim: 10
+    bil: mascote/bil_placa.png
+    placa: "CHURRASCO"
+    titulo: "CHURRASCO"
+    subtitulo: "picanha e maminha"
+    fotos:
+      - {arquivo: cortes/picanha, nome: "PICANHA"}
+      - {arquivo: cortes/maminha, nome: "MAMINHA"}
+      # para forçar a hora da foto: {arquivo: ..., nome: ..., entra: 1.5}
+      #   (segundos depois do começo da cena)
+
+  - nome: panela
+    inicio: 10
+    fim: 15
+    bil: mascote/bil_placa.png
+    placa: "PANELA"
+    titulo: "PANELA"
+    subtitulo: "acém e músculo"
+    fotos:
+      - {arquivo: cortes/acem, nome: "ACÉM"}
+      - {arquivo: cortes/musculo, nome: "MÚSCULO"}
+
+  - nome: forno
+    inicio: 15
+    fim: 20
+    bil: mascote/bil_placa.png
+    placa: "FORNO"
+    titulo: "FORNO"
+    subtitulo: "coxão suíno"
+    fotos:
+      - {arquivo: cortes/coxao_suino, nome: "COXÃO SUÍNO"}
+
+  - nome: assado
+    inicio: 20
+    fim: 24
+    bil: mascote/bil_placa.png
+    placa: "ASSADO"
+    titulo: "ASSADO"
+    subtitulo: "costelinha suína"
+    fotos:
+      - {arquivo: cortes/costelinha_suina, nome: "COSTELINHA SUÍNA"}
+
+  - nome: final
+    inicio: 24
+    fim: 30
+    bil: mascote/bil_joinha.png
+    bil_altura: 820
+    logo_grande: sim
+    textos:
+      - {texto: "FRIGORÍFICO BOI FORTE", estilo: titulo}
+      - {texto: "Santa Cruz/RN", icone: local}
+      - {texto: "(84) 99661-0375", icone: whatsapp, estilo: destaque}

@@ -53,3 +53,6 @@ O git do GitHub costuma funcionar mesmo assim. Monte o `estudio/node_modules` as
 ## Novo vídeo
 Crie `estudio/projects/<slug>` com `tools/new_project.py`, reaproveite `projects/judas/scenes/cast.js` e
 `scenes/sets/sets.js` (personagens com manto, perfil de Judas, palavras de impacto, cenários) e escreva novas cenas.
+
+## Outros projetos
+- `reels-bil/` — Reels do mascote Bil (Frigorífico Boi Forte), em Python + ffmpeg. Edite `video.yaml` e rode `python3 gerar_video.py`.
