@@ -244,6 +244,84 @@ def alinhar_cenas(cenas, pausas, fala_ini, fala_fim, dur_plano):
     return escolha[::-1], internas
 
 
+def transcrever(p):
+    """Palavras com tempo (faster-whisper). Guarda em cache em saida/. None se não houver Whisper."""
+    import json, difflib  # noqa
+    cache = os.path.join(AQUI, "saida", "transcricao.json")
+    chave = f"{p}|{os.path.getmtime(p)}"
+    if os.path.isfile(cache):
+        d = json.load(open(cache, encoding="utf-8"))
+        if d.get("chave") == chave:
+            return d["segmentos"]
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError:
+        return None
+    print("Transcrevendo a narração (Whisper)...")
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         capture_output=True).stdout
+    a = np.frombuffer(raw, np.float32).copy()
+    segs, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(a, language="pt", word_timestamps=True)
+    out = [{"ini": s.start, "texto": s.text.strip(),
+            "palavras": [[w.word.strip(), w.start] for w in s.words]} for s in segs]
+    os.makedirs(os.path.dirname(cache), exist_ok=True)
+    json.dump({"chave": chave, "segmentos": out}, open(cache, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return out
+
+
+def _norm(s):
+    import unicodedata
+    s = unicodedata.normalize("NFD", s.lower())
+    return re.sub(r"[^a-z0-9]", "", "".join(ch for ch in s if unicodedata.category(ch) != "Mn"))
+
+
+def _parecido(a, b):
+    import difflib
+    return difflib.SequenceMatcher(None, _norm(a), _norm(b)).ratio() >= 0.72
+
+
+def achar_palavra(segs, chaves, depois_de, seg_novo=True):
+    """Primeira palavra falada (após 'depois_de') parecida com alguma chave → (seg_ini, palavra_ini)."""
+    chaves = [k for k in chaves if len(_norm(k)) >= 4]
+    lista = [(s["ini"], w, t) for s in segs for w, t in s["palavras"]]
+    for i, (si, w, t) in enumerate(lista):
+        if (si if seg_novo else t) <= depois_de:
+            continue
+        for k in chaves:
+            if _parecido(w, k) or (i + 1 < len(lista) and _parecido(w + lista[i + 1][1], k)):
+                return si, t
+    return None
+
+
+def alinhar_por_palavras(cenas, segs, atraso):
+    """Cena começa na frase onde aparece sua palavra-chave; foto entra quando o corte é falado."""
+    rel, ultimo = [], -1.0
+    fotos_t = {}
+    for i, ce in enumerate(cenas):
+        chaves = []
+        if ce.get("comeca_na_palavra"):
+            chaves = [ce["comeca_na_palavra"]]
+        else:
+            for k in ("placa", "titulo", "subtitulo"):
+                chaves += str(ce.get(k) or "").split()
+            for fo in ce.get("fotos") or []:
+                chaves += str(fo.get("nome", "")).split()
+            for it in ce.get("textos") or []:
+                chaves += str(it.get("texto", "")).split()
+        if i > 0:
+            r = achar_palavra(segs, chaves, ultimo + 0.05)
+            if not r:
+                return None, [f"Não achei na fala a cena '{ce['nome']}'."]
+            ce["inicio"] = round(max(r[0] - 0.12, ultimo + 0.5) + atraso, 2)
+            cenas[i - 1]["fim"] = ce["inicio"]
+            ultimo = r[0]
+        for k, fo in enumerate(ce.get("fotos") or []):
+            r = achar_palavra(segs, str(fo.get("nome", "")).split()[:1], ultimo - 0.01, seg_novo=False)
+            if r:
+                fotos_t[(i, k)] = r[1] + atraso - 0.15
+    return fotos_t, ["Tempos ajustados palavra por palavra (Whisper)."]
+
+
 # ------------------------------------------------------------ montagem
 def preparar(cfg):
     c = cfg["cores"]
@@ -261,7 +339,12 @@ def preparar(cfg):
         fala_ini = pausas[0][1] if pausas and pausas[0][0] < 0.05 else 0.0
         fala_fim = pausas[-1][0] if pausas and pausas[-1][1] >= L - 0.05 else L
         D = max(D, round(fala_fim + atraso + 1.2, 1))
-        if sim(nar.get("ajustar_pelas_pausas", "sim")):
+        segs = transcrever(p_nar) if sim(nar.get("ajustar_pelas_palavras", "sim")) else None
+        fotos_t, msg = alinhar_por_palavras(cenas, segs, atraso) if segs else (None, [])
+        relatorio += msg
+        if fotos_t is not None:
+            cfg["_fotos_t"] = fotos_t
+        elif sim(nar.get("ajustar_pelas_pausas", "sim")):
             r = alinhar_cenas(cenas, pausas, fala_ini, fala_fim, D)
             if r:
                 escolha, internas = r
@@ -463,7 +546,12 @@ def main():
                 else:
                     cw, giro, cx = 450, (-5 if k % 2 == 0 else 5), W * (0.27 if k % 2 == 0 else 0.73)
                 cd = cartao(im, fo.get("nome", ""), cw, alt, c, giro)
-                ent = float(fo["entra"]) if "entra" in fo else base_t + 0.7 * k
+                if "entra" in fo:
+                    ent = float(fo["entra"])
+                elif (i, k) in cfg.get("_fotos_t", {}):
+                    ent = cfg["_fotos_t"][(i, k)] - ce["inicio"]
+                else:
+                    ent = base_t + 0.7 * k
                 p["fotos"].append({"img": cd, "cx": cx, "cy": topo + alt / 2 + 25, "t": clamp(ent, 0.1, dur - 0.8),
                                    "lado": 1 if k % 2 else -1})
         prep.append(p)

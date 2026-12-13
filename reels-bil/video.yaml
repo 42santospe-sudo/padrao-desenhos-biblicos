@@ -15,7 +15,9 @@ duracao: 30            # segundos (se a narração for maior, o vídeo cresce)
 
 narracao:
   arquivo: audio/narracao.mp3     # narração completa num arquivo só
-  ajustar_pelas_pausas: sim       # sim = acha as trocas de cena pelas pausas da fala
+  ajustar_pelas_palavras: sim     # sim = ouve a narração e troca a cena na frase certa
+                                  #       e a foto entra quando o Bil fala o nome do corte
+  ajustar_pelas_pausas: sim       # plano B (sem Whisper): usa as pausas da fala
   comeca_em: 0.2                  # segundos de respiro antes da 1ª fala
   # Se preferir uma faixa por cena, apague "arquivo" acima e
   # coloque  audio: audio/cena1.mp3  dentro de cada cena.
