@@ -449,11 +449,20 @@ def linha_com_icone(item, c, larg_max):
     return sombra(im, 10, (0, 10), 90) if estilo == "destaque" else im
 
 
-def cartao(foto, nome, larg, alt, c, giro):
+def cartao(foto, nome, larg, alt, c, giro, ajuste="caber"):
     """Foto recortada no tamanho, borda branca, cantos redondos e etiqueta."""
-    k = max(larg / foto.width, alt / foto.height)
-    f = foto.resize((int(foto.width * k) + 1, int(foto.height * k) + 1), Image.LANCZOS)
-    f = f.crop(((f.width - larg) // 2, (f.height - alt) // 2, (f.width - larg) // 2 + larg, (f.height - alt) // 2 + alt))
+    if ajuste == "preencher":   # foto com fundo próprio: corta para encher o cartão
+        k = max(larg / foto.width, alt / foto.height)
+        f = foto.resize((int(foto.width * k) + 1, int(foto.height * k) + 1), Image.LANCZOS)
+        f = f.crop(((f.width - larg) // 2, (f.height - alt) // 2, (f.width - larg) // 2 + larg, (f.height - alt) // 2 + alt))
+    else:                       # foto em fundo branco: mostra o corte inteiro, sem cortar
+        bb = foto.convert("L").point(lambda v: 255 if v < 232 else 0).getbbox()   # tira a sobra branca
+        a = foto.getchannel("A").getbbox() if foto.mode == "RGBA" else bb
+        if bb and a:
+            foto = foto.crop((max(bb[0], a[0]), max(bb[1], a[1]), min(bb[2], a[2]), min(bb[3], a[3])))
+        f = Image.new("RGBA", (larg, alt), (255, 255, 255, 255))
+        p = caber(foto, larg * 0.9, alt * 0.84)
+        f.alpha_composite(p, ((larg - p.width) // 2, (alt - p.height) // 2 - 10))
     b = 14
     card = Image.new("RGBA", (larg + 2 * b, alt + 2 * b + 20), (0, 0, 0, 0))
     ImageDraw.Draw(card).rounded_rectangle((0, 0, card.width - 1, alt + 2 * b - 1), 34, fill="white")
@@ -545,7 +554,7 @@ def main():
                     cw, giro, cx = 760, -3, W / 2
                 else:
                     cw, giro, cx = 450, (-5 if k % 2 == 0 else 5), W * (0.27 if k % 2 == 0 else 0.73)
-                cd = cartao(im, fo.get("nome", ""), cw, alt, c, giro)
+                cd = cartao(im, fo.get("nome", ""), cw, alt, c, giro, fo.get("ajuste", "caber"))
                 if "entra" in fo:
                     ent = float(fo["entra"])
                 elif (i, k) in cfg.get("_fotos_t", {}):
