@@ -52,6 +52,7 @@ cenas:
     inicio: 0
     fim: 4
     bil: mascote/bil_tabua.png
+    bil_video: mascote/ia/bil_abertura.mp4   # Bil animado por IA (apague a linha para usar a foto parada)
     bil_altura: 1250
 
   - nome: churrasco
@@ -110,6 +111,7 @@ cenas:
     inicio: 24
     fim: 30
     bil: mascote/bil_joinha.png
+    bil_video: mascote/ia/bil_joinha.mp4
     bil_altura: 820
     logo_grande: sim
     textos:

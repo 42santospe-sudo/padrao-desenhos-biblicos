@@ -528,6 +528,18 @@ def main():
         alt_bil = float(ce.get("bil_altura", 880))
         b = caber(b, 1040, alt_bil * 1.06)
         p = {"bil": b, "alt": alt_bil, "itens": [], "fotos": []}
+        pasta_q = os.path.splitext(os.path.join(AQUI, ce["bil_video"]))[0] + "_quadros" if ce.get("bil_video") else None
+        if pasta_q and os.path.isdir(pasta_q):   # Bil animado por IA (quadros sem fundo)
+            qs = sorted(os.path.join(pasta_q, f) for f in os.listdir(pasta_q) if f.endswith(".png"))
+            caixa = None
+            for q in qs[::6]:
+                bb = Image.open(q).getchannel("A").point(lambda a: 255 if a > 40 else 0).getbbox()
+                if bb:
+                    caixa = bb if not caixa else (min(caixa[0], bb[0]), min(caixa[1], bb[1]), max(caixa[2], bb[2]), max(caixa[3], bb[3]))
+            k = min(1040 / (caixa[2] - caixa[0]), alt_bil * 1.06 / (caixa[3] - caixa[1]))
+            p["quadros"], p["caixa"], p["k"] = qs, caixa, k
+        elif ce.get("bil_video"):
+            faltando.append(ce["bil_video"] + " (rode tirar_fundo_video.py)")
         y = 215 if not ce.get("logo_grande") else 170
         if ce.get("logo_grande"):
             lg = sombra(caber(logo, 560, 400), 14, (0, 14), 110)
@@ -594,6 +606,13 @@ def main():
         esc = (0.80 + 0.20 * pop) * (1 + 0.018 * math.sin(2 * math.pi * t / 1.7)) * (1 + 0.025 * fala)
         giro = 2.0 * math.sin(2 * math.pi * t / 2.6) + 1.5 * fala * math.sin(t * 9)
         bi = p["bil"]
+        if p.get("quadros"):
+            q = p["quadros"][min(int(lt * FPS), len(p["quadros"]) - 1)]
+            bq = Image.open(q).crop(p["caixa"])
+            bi = bq.resize((int(bq.width * p["k"]), int(bq.height * p["k"])), Image.BILINEAR)
+            parado = lt * FPS >= len(p["quadros"]) - 1   # acabou o clipe: segue com a animação leve
+            if not parado:
+                esc, giro, fala = 0.80 + 0.20 * pop, 0.0, 0.0
         bi = bi.resize((int(bi.width * esc), int(bi.height * esc * (1 + 0.02 * fala))), Image.BILINEAR)
         bi = bi.rotate(giro, Image.BICUBIC, expand=True)
         by = H - bi.height + 40 + 10 * math.sin(2 * math.pi * t / 0.9) * (0.3 + fala) + 300 * ease_in(saindo) * 0
